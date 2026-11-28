@@ -14,6 +14,9 @@ The full request and answer of each run are in the linked file.
 | 4 | 2026-11-08 | Test 9: our questions (simple wording) | Constitution v1; question-checker v1.1; questions v6 | Pass: all three valid | Shared note: H0 two-sided while H1 one-sided. RQ2: raters' blinding not stated. RQ3: developers' use of AI not stated | Questions v7: each H0 is the exact opposite of its H1; RQ2 raters blind to group; RQ3 developers work without AI tools | [run 4](floor2/2026-11-08_run4.md) |
 | 5 | 2026-11-08 | My questions (Q3 only) | constitution v1, question-checker v1.1, questions v10 | pass | Q3 valid with the new definition. Notes: Copilot preview before the cutoff, learners vs professionals, checker and AI tools not named | None; planning points moved to the RQ3 decision | [run 5](floor2/2026-11-08_run5.md) |
 
+| 6 | 2026-11-28 | Test 10: our project question | constitution v3 (check), question-checker v1.2, questions v14 | Question not valid (Q6); hypothesis valid | Population and context only in the definitions, not in the wording. Notes: total may hide opposite effects; form state not defined (before or after an invalid submission); no reasons for axe-core, WCAG 2.1, one challenge (rule 61) | Questions v15: population and context in the wording; two form states; reasons table; per-criterion report. Rerun test 10 | [run 6](floor2/2026-11-28_run6.md) |
+| 7 | 2026-11-28 | Test 10: our project question (rerun) | constitution v3, question-checker v1.2, questions v15 | Pass: valid | Q6 now met. Flags: neutral question vs one-sided H1 (H2); "native HTML labels are not ARIA" in our reason | Questions v16: reason for the neutral question written down; reason for H1 reworded; axe-core repeatability marked to verify. Wording unchanged | [run 7](floor2/2026-11-28_run7.md) |
+
 Questions v7 have not been rerun. The changes were only to the definitions and the null hypotheses.
 Version history of the questions: `research/questions_notes.md`.
 
@@ -24,6 +27,7 @@ Version history of the questions: `research/questions_notes.md`.
 | 1 | 2026-11-08 | Our questions, request only | constitution v1, strategy-advisor v1.0, decision-table v1, request v1 (questions missing) | pass (incomplete input) | Asked for the missing questions, did not invent them; asked if floor 2 was passed | Constraints merged into questions.md (v8). Rerun | [run 1](floor3/2026-11-08_run1.md) |
 | 2 | 2026-11-08 | Our three questions | constitution v1, strategy-advisor v1.0, decision-table v1, questions v8 | pass | All skill rules followed. Same first choices as our guess. Two inconsistencies in our decision table: "few participants" as a built-in price; "mining code repositories" as a method | None in the skill. Decision table points left for the group | [run 2](floor3/2026-11-08_run2.md) |
 | 3 | 2026-11-08 | Our questions (Q3 only, new definition) | constitution v1, strategy-advisor v1.0, decision-table v1, questions v10 | pass | All rules followed. Our design is a combination (sample study of existing forms + controlled AI generation), not one laboratory experiment; the comparison is observational | None in the skill. Our RQ3 decision changed | [run 3](floor3/2026-11-08_run3.md) |
+| 4 | 2026-11-28 | Our project question (questions v16) | constitution v3, strategy-advisor v1.1, decision-table v1, questions v16 | pass | Same two parts as our decision (sample study of developer solutions + controlled AI generation); the AI side alone is a partial fit. New: define the publication date; an expert audit (judgment study); listing and exclusion rules in advance; rule 60 applied | Questions v17: date = repository creation date recorded by GitHub; listing and exclusion rules. Draft decision in `strategy_guess.md` for the group | [run 4](floor3/2026-11-28_run4.md) |
 
 ## Floor 4 — Review Manager
 
@@ -40,3 +44,10 @@ Version history of the questions: `research/questions_notes.md`.
 Protocol version 1 approved by the group on 2026-11-14. The constitution in the project Instructions is v2 (rules 40–57), and web search is on.
 
 **2026-11-28:** constitution v3 and protocol v2 are not yet uploaded. The runs above used constitution v2 and protocol v1. After uploading: rerun floor 4 tests 5 and 8, and add a section here for the floor 1 runs (tests 1–29).
+
+### Floor 4 runs on protocol v2
+
+| # | Date | Test | Files used | Result | What we found | What we fixed | Full run |
+|---|---|---|---|---|---|---|---|
+| 8 | 2026-11-28 | Test 8: our own search, RV3 | Constitution v3 (check it was pasted); review-manager v1.1; protocol v2 (draft); web search on | Pass | Exact RV3 string, four logged searches, 18 studies screened (4 include, 10 unsure, 4 exclude), both known papers found. Three gaps in our criteria: secondary studies, LLM as checker or repairer, tool papers | Protocol v2: E6 and three scope rules proposed for the group (not yet approved). Manual part of test 8 (Google Scholar, IEEE Xplore, 10 papers screened by hand) not done | [test 8 run 1](floor4/2026-11-28_test08_run1.md) |
+

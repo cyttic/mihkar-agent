@@ -18,9 +18,9 @@ Are AI-generated web forms more or less accessible to people with disabilities t
 ## Our own analysis
 | Type | Refuting result | Open issues |
 |---|---|---|
-| Comparison of two groups (relationship, not causality: the groups are not assigned at random) | No difference in the mean number of violations | The direction is open on purpose (see below). Automated checkers find only part of the problems: a manual check of a sample by an accessibility expert is a possible extension |
+| Comparison of two groups (relationship, not causality: the groups are not assigned at random) | The same mean number of violations, or fewer, in the AI-generated forms | The direction is open on purpose (see below). Automated checkers find only part of the problems: a manual check of a sample by an accessibility expert is a possible extension |
 
-### Why the hypothesis changed from one-sided to two-sided
+### The direction of the hypothesis (history)
 The old H3 said "AI-written web code has more accessibility violations". A web search on 2026-11-28 found a close
 study whose abstract reports the opposite on basic features:
 - Suh, H., Tafreshipour, M., Malek, S., & Ahmed, I. (2025). *Human or LLM? A Comparative Study on Accessible Code
@@ -28,8 +28,12 @@ study whose abstract reports the opposite on basic features:
   full paper not read]. GPT-4o and Qwen2.5-Coder compared with human-written code: AI code often more accessible on
   colour contrast and alternative text, weaker on ARIA attributes.
 
-A one-sided "AI is worse" hypothesis would contradict the closest evidence. The lecturer asks "why do you expect
-that?", and we have no answer for a direction, so H1 is two-sided.
+Questions v13 (2026-11-28) made H1 two-sided, because a general "AI is worse" hypothesis would contradict the closest
+evidence. But the lecturer's criteria (28.10) and our floor 2 (mandatory H3) require the direction of the relationship.
+**Questions v14 (2026-11-28, group decision, option A):** H1 is one-sided again, now with a reason that is specific to
+forms: the study found AI weaker on complex features (ARIA), and form accessibility depends mostly on them (labels tied
+to fields, announced error messages, required and invalid states). This is our inference from one abstract; floor 4
+must check it, especially against the studies on form components.
 
 ### Leads for floor 4 (found by search on 2026-11-28, NOT verified; never cite them before floor 4 checks them)
 | Lead | What the search snippet said | Why it matters |
@@ -49,6 +53,7 @@ difference is real after reading the full papers, especially the form benchmark.
 - Old RQ2: Do reviewers report a different number of defects when code is labelled as AI-generated? Parked: it rests on code review finding defects, which the lecturer questioned; the direction of the hypothesis had no basis yet.
 
 Left for the design and measurement floors: the AI assistants and their versions, the prompts, the axe-core version and settings, the number of forms per group (sample size).
+Also for the measurement floor (from floor 4 test 8, 2026-11-28): Suh et al. report an inaccessibility *rate* (violations relative to page size) from two checkers, not a raw count. Decide: raw count, rate, or both; one checker or two.
 
 ## Change log
 | Date | Version | Change |
@@ -66,3 +71,8 @@ Left for the design and measurement floors: the AI assistants and their versions
 | 2026-11-08 | 11 | Floor 2 (run 5) and floor 3 (run 3) on the new RQ3: valid. Floor 2 status line updated. Questions unchanged. |
 | 2026-11-14 | 12 | The file is now three tables (questions and hypotheses, definitions, constraints) so it is easier to read. Wording unchanged. |
 | 2026-11-28 | 13 | One question only, as the lecturer asked: the accessibility question (old RQ3). Old RQ1 and RQ2 parked. Added the research problem (what bothers us, what is known, what is not known). H1 now two-sided, because the closest study (Suh et al. 2025) found mixed results. Definitions made exact: specification named, AI code assistant, developer (includes learners), checker named (axe-core), violation counted per rule per element. Must go through floor 2 and floor 3 again. |
+| 2026-11-28 | 14 | Group decision (option A): H1 one-sided again: AI-generated forms have a higher mean number of violations per form. Reason specific to forms (complex features: labels, error announcements, field states). Needed because the lecturer's criteria and floor 2 (H3) require a direction. Must go through floor 2 (test 10) and floor 3 again. |
+| 2026-11-28 | 15 | Floor 2 run 6 (test 10 on v14): question not valid, Q6 (population and context only in the definitions); hypothesis valid. Fixed: the specification and the developer group (published before 21 June 2022) are now in the question, H1 and H0. Acted on its three notes: form checked in two states (as loaded, after an empty submission); checker version and rule set fixed; reasons table (one specification, sign-up form, axe-core, WCAG 2.1, cutoff); violations also reported per WCAG criterion. Must pass floor 2 again. |
+| 2026-11-28 | 16 | Floor 2 run 7 (test 10 on v15): valid. Acted on its two flags: the reason for a neutral question with a directional H1 is now written in the file (it was a group decision in v5 but not stated); the reason for H1 no longer calls labels ARIA (native HTML labels are not ARIA; Suh et al. report only the ARIA weakness). The repeatability of axe-core marked "to verify". Wording of the question, H1 and H0 unchanged. |
+| 2026-11-28 | 17 | From floor 3 run 4: publication date defined (repository creation date recorded by GitHub, not commit dates); how solutions are listed and excluded, fixed in advance. Definitions only: wording of the question, H1 and H0 unchanged, so the floor 2 pass (run 7) holds. |
+| 2026-11-28 | 18 | Reasons table: new row "Web code, not mobile or desktop apps" (user-interface code; one numbered standard and automated checkers; public same-task data from before AI; comparable with Suh et al.). Wording of the question, H1 and H0 unchanged. |

@@ -2,8 +2,8 @@
 
 > **Update 2026-11-28:** the proposal now has one research question, the accessibility question (old RQ3), as the
 > lecturer asked. RQ1 and RQ2 below are kept only as history (parked as possible follow-up studies, see
-> `questions_notes.md`). The RQ3 decision below still holds. The question was reworded (questions v13: H1 two-sided,
-> exact definitions), so it goes through floor 2 and floor 3 again.
+> `questions_notes.md`). The RQ3 decision below still holds. The question was reworded (questions v14: one question, H1 one-sided with a
+> reason specific to forms, exact definitions), so it goes through floor 2 and floor 3 again.
 
 The lecturer's order: we choose first, then we run floor 3 and compare.
 Written on 2026-11-08, before the floor 3 run. Drafted together with Claude.
@@ -59,3 +59,21 @@ Change anything you disagree with **before** you run floor 3. Do not change it a
 - **Time is enough.** 5 weeks is a normal window for an online survey. RQ3 needs no participants.
 - **The number of participants is the real risk, not the time.** RQ2 with 20–40 people is far below the 92 in the power analysis above, and many people drop out of online experiments.
 - **Plan:** run RQ1 and RQ2 in **one online session** (one recruitment drive). The review task comes first and the trust questionnaire after it, so the questions about AI do not reveal the aim of the task. State the small sample of RQ2 as a limitation and do a power analysis in the proposal.
+
+## Floor 3, run 4 (2026-11-28): our project question, questions v16
+
+### Comparison with our decision of 2026-11-08
+- **Agreed:** the same two parts: a sample study of existing developer solutions on GitHub, and controlled generation of AI forms.
+- **The agent added:** the AI side alone is only a partial fit (it never touches the human baseline), so the overall design stays a combination with an observational comparison; define the publication date; an expert audit of a small sample (judgment study) to cover what the checker misses; a field study of a few forms as a less common alternative, to explain *why* forms fail.
+- **Disagreed:** nothing.
+
+### Our decision (DRAFT: the group approves or changes it, then it goes into the method chapter)
+| | Decision | Why | Price we accept |
+|---|---|---|---|
+| Strategy | **Combination:** sample study of existing developer solutions (repository mining) + controlled generation of AI forms (laboratory experiment with tools as actors). The comparison between the groups is observational | Real code from many authors (goal A) and a controlled, repeatable AI side (goal B) | Confounded comparison (who publishes, learners, time period, how the code was made); one specification; no proof of cause |
+| Most important goal | **B, precision** (proposal): the whole design is built for a fair, exact comparison: one specification, fixed prompts, one checker, fixed rules | Without precision, a difference in counts means nothing | Realism (C) and generalization beyond one form (A) |
+| Complement | **Judgment study, optional:** one or two accessibility experts audit a small random sample from both groups by hand, blind to the group | Covers the problems axe-core cannot find; checks the construct of our measure | Experts are chosen on purpose; small sample; needs an available expert |
+| Not taken | Field study of a few forms | — | It explains mechanisms but gives no comparison of counts; possible follow-up |
+
+Fixes from run 4, already in questions v17: publication date = repository creation date recorded by GitHub; listing procedure and exclusion rule written in advance.
+

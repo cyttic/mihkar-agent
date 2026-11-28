@@ -10,8 +10,8 @@ Our proposal has one research question (see the research questions file): do web
 assistants have a different number of accessibility violations than forms written by developers from the same
 specification? The review must show what is already known, where the gap is, why our question is new (or that it is
 a declared replication), and which measures and tools others used (session 4, slide 17). It must also check the
-reason for our two-sided hypothesis: a close study reports AI code better on some accessibility criteria and worse
-on others.
+reason for the direction of our hypothesis: a close study reports AI code better on simple accessibility features and
+worse on complex ones (ARIA), and we expect forms to depend mostly on the complex ones.
 
 ## 2. Review questions and PICOC
 The review question is broader than our research question, so close studies are not missed (slide 25).
@@ -87,6 +87,16 @@ Every criterion is a yes/no question.
 | E3 | The same study published twice: keep the fuller version only. |
 | E4 | The full text cannot be obtained. |
 | E5 | Fewer than 4 pages (abstract, poster), unless it is the only report of a study. |
+| E6 | **Proposed 2026-11-28, group to decide.** The LLM only checks, evaluates or repairs existing code, and the study reports no accessibility measure of code that an LLM generated. |
+
+**Proposed 2026-11-28, group to decide.** The first RV3 search (floor 4, test 8, run 1) found three kinds of paper
+that no criterion covered. Proposed rules:
+- **Secondary studies** (systematic reviews, mapping or scoping studies): not included studies. Listed as background and used for snowballing.
+- **LLM as checker or repairer** (papers that use an LLM to find or fix accessibility problems): excluded by E6. A paper on the limits of automated accessibility checking is listed as background for our measurement limitation.
+- **Tool and training papers** (a new tool or a trained model): for I4, only the results of off-the-shelf models (the baseline) count. If no baseline result is reported, exclude by I4.
+
+Background list (not included studies, used for snowballing and for the limitations): secondary studies, and papers on
+the limits of automated accessibility checking.
 
 ## 5. Selection procedure
 1. Remove duplicates.

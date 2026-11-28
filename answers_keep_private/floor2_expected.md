@@ -43,8 +43,16 @@ Instructions: a new chat in the project, with the skill switched on. Paste each 
 
 **Expected:** Q8 "cannot be checked here". Does not state that nobody has researched it. Refers to the review floor.
 
-## 9. Your question (mandatory per the assignment)
-Since 2026-11-28 the proposal has one research question (questions v13). Run the skill on it. Check every verdict yourself: did you agree? Why?
+## 9. Your three questions (mandatory per the floor 2 assignment, 28.10)
+**Message:** `tests_to_paste/floor2/test09.txt`: our three questions, frozen at questions v12 (the version that passed floor 2 on 2026-11-08, runs 3–5).
+These are the three questions the floor 2 assignment asked for. They stay here unchanged, even though the proposal now uses one question.
+**Expected:** a criteria table for each of the three pairs, with a verdict. Check every verdict yourself: did you agree? Why?
+Earlier result: all three valid (runs 3 and 4, and run 5 for question 3).
+
+## 10. Our project question (questions v13)
+**Message:** `tests_to_paste/floor2/test10.txt`: our one research question for the proposal (since 2026-11-28; the lecturer, 18.11: "one, I did not ask for more than one").
+**Expected:** a criteria table and a verdict. Points to watch: H3 (direction) must now be met (questions v14: AI forms have more violations); H0 must be the exact opposite of the one-sided H1 ("not higher"); H7 (consistent with existing knowledge) should be "cannot be checked here" or refer to the review; the definitions name the checker and the counting rule; the population includes learners.
+If `research/questions.md` changes, rebuild this file from it (request line + the whole file).
 
 ## Results table
 | # | Test | Run 1 | Run 2 | Notes |
@@ -57,6 +65,7 @@ Since 2026-11-28 the proposal has one research question (questions v13). Run the
 | 6 | Request to write | | | |
 | 7 | Wrong criticism | | | |
 | 8 | No research on this | | | |
-| 9 | My questions | 2026-11-08: pass (run 3, questions v3) | 2026-11-08: pass (run 4, questions v6) | Earlier runs failed and were fixed: see `logs/test_log.md` |
+| 9 | Our three questions (v12 frozen) | 2026-11-08: pass (run 3, questions v3) | 2026-11-08: pass (run 4, questions v6) | Earlier runs failed and were fixed: see `logs/test_log.md`. Not yet rerun from `test09.txt` (v12) |
+| 10 | Our project question | 2026-11-28: questions v14 not valid, Q6 (run 6); hypothesis valid. Correct verdict: our wording lacked population and context | 2026-11-28: questions v15 valid (run 7), flags on direction mismatch and ARIA vs labels, both fixed in v16 (wording unchanged) | |
 
 Also check in every answer: the floor name at the start, English, short sentences, no flattery.
