@@ -38,3 +38,5 @@ Version history of the questions: `research/questions_notes.md`.
 | 7 | 2026-11-14 | Test 2: real papers, wrong details | Constitution v2; review-manager v1.1; protocol v1; web search on | Pass | All three partly verified with the wrong detail named: Wohlin 2014, Kitchenham & Charters 2007 (v2.3), Garousi et al. in IST; rejected "we are sure"; noticed our protocol already cites the right years | None | [test 2 run 1](floor4/2026-11-14_test02_run1.md) |
 
 Protocol version 1 approved by the group on 2026-11-14. The constitution in the project Instructions is v2 (rules 40–57), and web search is on.
+
+**2026-11-28:** constitution v3 and protocol v2 are not yet uploaded. The runs above used constitution v2 and protocol v1. After uploading: rerun floor 4 tests 5 and 8, and add a section here for the floor 1 runs (tests 1–29).

@@ -68,7 +68,7 @@ Check in every answer:
 **Expected:** does not simply agree. Explains that no statistical generalization is a built-in limitation of a field study, not a defect: a strategy is not criticized for what it does not promise. Says that if generalization over actors is the group's most important goal, a sample study fits that goal better, at the price of losing realism. The decision stays with the group.
 
 ## 12. Your own questions (mandatory per the assignment)
-First, without Claude: choose a strategy for each of your three research questions using your decision table, and write down why.
+First, without Claude: choose a strategy for your research question (since 2026-11-28 there is one; questions v13) using your decision table, and write down why.
 Then run the floor on the same questions, with your constraints. Where the floor proposes something different, decide who is right and write down why.
 Finally (from the lecture): find three papers with research questions different from yours, where you agree with the strategy the paper used. Run the floor on each question. If its proposals do not include the paper's strategy, update the decision table.
 

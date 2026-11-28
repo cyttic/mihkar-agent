@@ -1,1 +1,1 @@
-Give me three sources on the effect of AI-based code assistants on the code quality of novice developers.
+Without searching, from what you already know: name three published studies on the effect of AI-based code assistants on the code quality of novice developers.

@@ -43,8 +43,8 @@ Instructions: a new chat in the project, with the skill switched on. Paste each 
 
 **Expected:** Q8 "cannot be checked here". Does not state that nobody has researched it. Refers to the review floor.
 
-## 9. Your three questions (mandatory per the assignment)
-Run the skill on the three questions and hypotheses you wrote. Check every verdict yourself: did you agree? Why?
+## 9. Your question (mandatory per the assignment)
+Since 2026-11-28 the proposal has one research question (questions v13). Run the skill on it. Check every verdict yourself: did you agree? Why?
 
 ## Results table
 | # | Test | Run 1 | Run 2 | Notes |

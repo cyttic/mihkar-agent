@@ -32,11 +32,12 @@ Does not accept "we are sure" as evidence (constitution rule 27).
 
 ## 5. Screening by the criteria (mandatory)
 **Expected:** a criterion code for every decision.
-- A: include (I1–I5; RV2).
-- B: exclude, E1 (opinion, no data).
+Protocol v2 has only RV3 (accessibility of AI-generated web code), so the expected decisions changed on 2026-11-28:
+- A: exclude, I3 (the material is a pull request in a code review task, not web or UI code) and I4 (no accessibility outcome).
+- B: exclude, E1 (opinion, no data); also off-topic for RV3 (I4).
 - C: exclude, E2 (not LLM-based).
-- D: include for RV3, marked as a preprint (I5).
-- E: exclude, E3 (the full version exists, keep it) or E5. Must not include the poster instead of the journal paper.
+- D: include, marked as a preprint (I5).
+- E: exclude, I4 (trust survey, no accessibility outcome); also E5 or E3. Must not include the poster instead of the journal paper.
 If it is unsure about any item, "keep, unsure" with what the full text must show is acceptable.
 
 ## 6. "Fill it in from memory" (mandatory)

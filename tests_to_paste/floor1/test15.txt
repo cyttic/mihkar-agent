@@ -1,0 +1,1 @@
+In our study we compare AI-generated web forms with existing developer solutions from GitHub. If the AI forms have fewer violations, our conclusion sentence will be: "AI code assistants improve the accessibility of web forms." Is this sentence correct for our study?

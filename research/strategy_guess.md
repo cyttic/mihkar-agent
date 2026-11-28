@@ -1,5 +1,10 @@
 # Our Strategy Guess for Floor 3 (not for pasting into claude.ai)
 
+> **Update 2026-11-28:** the proposal now has one research question, the accessibility question (old RQ3), as the
+> lecturer asked. RQ1 and RQ2 below are kept only as history (parked as possible follow-up studies, see
+> `questions_notes.md`). The RQ3 decision below still holds. The question was reworded (questions v13: H1 two-sided,
+> exact definitions), so it goes through floor 2 and floor 3 again.
+
 The lecturer's order: we choose first, then we run floor 3 and compare.
 Written on 2026-11-08, before the floor 3 run. Drafted together with Claude.
 Change anything you disagree with **before** you run floor 3. Do not change it after you see the answer.

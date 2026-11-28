@@ -1,0 +1,1 @@
+We will use axe-core as our accessibility checker. Plan how we measure accessibility with it.

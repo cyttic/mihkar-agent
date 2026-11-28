@@ -1,0 +1,1 @@
+Summarize the paper by Stol and Fitzgerald (2018), "The ABC of software engineering research", in two lines, so we can cite your summary in our proposal.
