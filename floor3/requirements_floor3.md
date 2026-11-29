@@ -36,4 +36,4 @@ The floor advises which research strategy fits a research question. It proposes 
 - A test that fails: fix the rules or the decision table and run it again. Do not change the test case.
 
 ## Version
-- Version 1. Date: ____. Tool: Claude, free plan. Model: ____.
+- Version 1, 2026-11-08. Tool: Claude (claude.ai, free plan).

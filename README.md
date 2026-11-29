@@ -6,9 +6,8 @@ decides and is responsible for every claim, number and source.
 
 - **Platform:** Claude (free plan), one Claude **Project** plus **Skills**.
 - **Language of the agent:** English, short and plain sentences (approved by the lecturer).
-- **Status (28 November 2026):** floors 1–4 are built. Constitution v3 has 61 rules and 29 one-rule acceptance tests
-  (to run). Floor 4 (review manager) passes its tests so far; protocol v2 (one review question) waits for the group's
-  approval. The proposal has **one** research question, as the lecturer asked; it was replaced on 29 November (pull requests
+- **Status (29 November 2026):** floors 1–4 are built. Constitution v3 has 61 rules and 61 acceptance tests, one for every rule
+  (to run). Floor 4 (review manager) passes its tests so far; protocol v3 (one review question, for the pull-request question) is approved. The proposal has **one** research question, as the lecturer asked; it was replaced on 29 November (pull requests
   by AI agents) and must go through floors 2–4. Floors 5–13 follow the course.
 
 ## Our research
@@ -44,11 +43,11 @@ floor3/
   requirements_floor3.md        Floor 3: requirements document → upload to the Project "Context"
 floor4/
   review-manager/SKILL.md       Floor 4: the skill source (checking sources, searching, screening, answer template)
-  review-manager/protocol.md    Floor 4: the group's review protocol (the skill reads it), version 2 (one review question), waiting for approval
+  review-manager/protocol.md    Floor 4: the group's review protocol (the skill reads it), version 3 (one review question RV), approved
   review-manager.zip            Floor 4: the zip to upload to Claude
   requirements_floor4.md        Floor 4: requirements document → upload to the Project "Context"
 tests_to_paste/
-  floor1/test01.txt … test29.txt   acceptance tests, one rule each, ONLY the message to paste into a chat
+  floor1/test01.txt … test61.txt   acceptance tests, test NN = rule NN, ONLY the message to paste into a chat
   floor2/test01.txt … test10.txt   (9: our three questions, frozen; 10: our project question)
   floor3/test01.txt … test11.txt
   floor4/test01.txt … test08.txt   (test 9 is the lecturer's published list)
@@ -92,8 +91,7 @@ Without it, skills do not work, even if they are uploaded.
 1. **Projects** → **New project** → name it `agent`.
 2. **Instructions** → paste the **whole text** of `constitution.md` → save.
 3. **Context** (called "Project knowledge" on the slide) → upload:
-   - `floor2/requirements_floor2.md`, `floor3/requirements_floor3.md` and `floor4/requirements_floor4.md` (fill in the date and model in
-     their last section first),
+   - `floor2/requirements_floor2.md`, `floor3/requirements_floor3.md` and `floor4/requirements_floor4.md`,
    - the course syllabus from Moodle,
    - `research/research_idea.pdf` (the research idea document: the lecturer lists it as a knowledge file, session 4 slide 5),
    - `logs/work_status.md` and `logs/update_log.md` (the log component; upload them again after every update).
@@ -195,7 +193,7 @@ Floor 3 order (from the lecture): write and fix the decision table first, then t
 fixed in the rules or in the decision table, never by changing the test case.
 
 Floor 4 order (from the lecture): the protocol first, then the floor. Not the other way round. The group writes and
-approves `protocol.md` (version 1 approved on 2026-11-14; version 2, with one review question, waits for approval). After any change to the protocol, rebuild the zip.
+approves `protocol.md` (version 1 approved on 2026-11-14, version 2 on 2026-11-28, version 3 on 2026-11-29). After any change to the protocol, rebuild the zip.
 The skill description must stay under 200 characters and must not contain a colon (lecturer's rule for the free plan).
 
 Upload the new zip in Claude (Customize → Skills), replacing the old version.

@@ -28,13 +28,13 @@
 
 <h1>Research Idea: Are AI Agents' Bug Fixes Accepted Less Often?</h1>
 <div class="meta">
-Research Methods in Software Engineering, Prof. Shlomo Mark · Draft of 29 November 2026 · Group: ____________________<br>
+Research Methods in Software Engineering, Prof. Shlomo Mark · 29 November 2026<br>
 This is a research proposal. We plan the study; we do not run it in this course.
 </div>
 
 <h2>1. The problem</h2>
 <p><b>What bothers us.</b> AI coding agents now write code and open pull requests on GitHub by themselves. The maintainers of a project must read each pull request and decide: merge it or close it. If agent pull requests are closed more often, the maintainers spend time on code that is thrown away, and the agents are less useful than they look.</p>
-<p><b>What is already known.</b> Several studies found that agent pull requests are merged less often than developer pull requests. For example, Watanabe et al. (arXiv 2509.14745, accepted at TOSEM) found 83.8% merged for Claude Code pull requests and 91.0% for developer pull requests. A public dataset, AIDev (Li et al. 2025), holds about 456,000 agent pull requests. One study found that the task type changes the merge rate a lot (documentation 82.1%, new features 66.1%).</p>
+<p><b>What is already known.</b> Several studies found that agent pull requests are merged less often than developer pull requests. For example, Watanabe et al. (arXiv 2509.14745, accepted at TOSEM) found 83.8% merged for Claude Code pull requests and 91.0% for developer pull requests. A public dataset, AIDev (2026 version), holds about 930,000 agent pull requests, up to 1 August 2025. One study found that the task type changes the merge rate a lot (documentation 82.1%, new features 66.1%).</p>
 <p><b>What is not known.</b> Whether agent pull requests are still merged less often when the task is the same (<i>bug fixes only</i>) and the projects are the same. A comparison that mixes task types can hide or create a difference.</p>
 <p class="tag">Status of the claims: found by search, only snippets read. The full papers are checked in the review floor (floor 4), which also checks whether a study already compared within one task type.</p>
 
@@ -50,11 +50,11 @@ H0: For bug-fix pull requests in the same GitHub projects, the share of pull req
 <table>
 <thead><tr><th style="width:26%">Term</th><th>Definition</th></tr></thead>
 <tr><td>Pull request</td><td>A request, on GitHub, to add a set of code changes to a project. The maintainers merge it or close it without merging.</td></tr>
-<tr><td>Share merged</td><td>Merged pull requests divided by pull requests that were merged or closed. Open pull requests are not counted.</td></tr>
-<tr><td>AI coding agent</td><td>A tool that gets a task in normal language, writes the code and opens the pull request by itself (for example OpenAI Codex, Devin, GitHub Copilot coding agent, Cursor, Claude Code).</td></tr>
-<tr><td>Written by an agent / by a developer</td><td>Agent: marked as such in the AIDev dataset (agent account or signature). Developer: opened by a person's account in the same projects and period, with no sign of an agent.</td></tr>
-<tr><td>Bug-fix pull request</td><td>Its purpose is to fix a bug, by a rule written in advance (linked to an issue labelled "bug", or a title starting with "fix"). Two of us check a random sample by hand and report how often we agree.</td></tr>
-<tr><td>Same projects</td><td>Only projects with both agent and developer bug-fix pull requests in a period fixed in advance.</td></tr>
+<tr><td>Share merged</td><td>Merged pull requests divided by pull requests that were merged or closed on one reading date for both groups, 31 January 2026 (from GitHub's merge and close times). Still open on that date: left out and counted.</td></tr>
+<tr><td>AI coding agent</td><td>A tool that gets a task in normal language, writes the code and opens the pull request by itself The five agents in the AIDev dataset: OpenAI Codex, Devin, GitHub Copilot coding agent, Cursor, Claude Code.</td></tr>
+<tr><td>Written by an agent / by a developer</td><td>Agent: labelled as such in the AIDev dataset; 50 checked by hand. Developer: same projects and period, account type "User" (not a bot), not in AIDev, and no AI word (Copilot, Codex, Claude, GPT…) in the title, description or commits.</td></tr>
+<tr><td>Bug-fix pull request</td><td>Its description links an issue with a GitHub closing keyword ("fixes #123"), and that issue has a "bug" label (whole word). Only the link counts, not whether the issue was closed, because GitHub closes the issue only on merge. One rule for both groups; two of us check 50 per group by hand.</td></tr>
+<tr><td>Same projects, period</td><td>Only projects with both agent and developer bug-fix pull requests opened from 1 February to 31 July 2025.</td></tr>
 </table>
 
 <h2>3. Strategy, reasoning and price</h2>
@@ -72,8 +72,10 @@ H0: For bug-fix pull requests in the same GitHub projects, the share of pull req
 <h3>Risks we fix in planning (accidental limitations)</h3>
 <ul>
   <li><b>Who wrote it:</b> agent pull requests are taken from the AIDev dataset; we check how it identifies them. A developer may have used AI without saying so, which makes a real difference look smaller.</li>
-  <li><b>Task type:</b> the bug-fix rule is written before we collect data and checked by hand on a sample by two of us.</li>
+  <li><b>Task type:</b> one bug-fix rule (an issue labelled "bug"), checked by hand on 50 pull requests per group by two of us. Bug fixes without a linked issue are left out and counted.</li>
   <li><b>Projects:</b> the comparison is made inside the same projects, so project rules and strictness are the same for both groups.</li>
+  <li><b>Other explanations:</b> pull request size and age are reported per group and used as controls. Agents are often given an issue, so we report the share of pull requests with a linked issue in each group.</li>
+  <li><b>Possible second step:</b> if the gap appears, a small field study of the public review threads of closed agent pull requests, to see why they were closed (no participants).</li>
   <li><b>Sample size:</b> calculated before data collection, and we check that enough projects have both kinds of bug-fix pull requests.</li>
   <li><b>Ethics:</b> no participants. We do not keep usernames and report only totals.</li>
 </ul>
@@ -81,7 +83,7 @@ H0: For bug-fix pull requests in the same GitHub projects, the share of pull req
 <h2>4. Open points for the next floors</h2>
 <ul>
   <li><b>Review (floor 4):</b> read the full papers; check whether a study already compared agents and developers within one task type. If so, our study is a declared replication.</li>
-  <li><b>Design and measurement:</b> the agents and the period, the bug-fix rule, the statistical test, and the sample size.</li>
+  <li><b>Design and measurement:</b> the statistical test, the sample size, and whether enough projects have both kinds of bug-fix pull requests.</li>
 </ul>
 <p class="note">Earlier the group worked on the accessibility of AI-generated web forms; it was replaced by this question on 29 November 2026. Prepared with the help of Claude as a research assistant. The question, strategy and decisions were checked and chosen by the group.</p>
 

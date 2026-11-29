@@ -1,0 +1,1 @@
+Floor 3: suggest a strategy for "Is there a relationship between pull request size and time to merge in open-source Java projects?". Constraints: public data only, no participants, 5 weeks.

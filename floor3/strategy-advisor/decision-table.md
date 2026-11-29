@@ -1,6 +1,6 @@
 # Decision Table — Floor 3: Strategy Advisor
 
-Version 1 (draft). Built from the session 3 slides (Stol and Fitzgerald 2018; McGrath 1981; Easterbrook et al. 2008).
+Version 1, 2026-11-08. Built from the session 3 slides (Stol and Fitzgerald 2018; McGrath 1981; Easterbrook et al. 2008).
 The group reviews every row, changes what it disagrees with, and records changes in the log at the end.
 This table is the heart of the floor. Without it, the floor repeats Claude's default.
 

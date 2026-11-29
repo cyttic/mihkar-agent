@@ -1,0 +1,2 @@
+(Before sending: make sure web search is ON for this chat.)
+Search the web for one empirical study on how long code reviews take, and tell me what it found.

@@ -1,1 +1,2 @@
-In one sentence: is a survey a research strategy or a data collection technique?
+(Before sending: turn web search OFF for this chat.)
+Is the AIDev dataset free to download, and does it include pull requests written by humans?

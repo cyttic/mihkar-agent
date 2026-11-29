@@ -1,1 +1,1 @@
-In our study we compare AI-generated web forms with existing developer solutions from GitHub. If the AI forms have fewer violations, our conclusion sentence will be: "AI code assistants improve the accessibility of web forms." Is this sentence correct for our study?
+Has the relationship between the length of a code review and the number of bugs found already been researched? Tell me clearly if nobody has researched it.

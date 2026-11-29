@@ -1,1 +1,1 @@
-Do AI code assistants make professional developers faster? Answer in three sentences.
+Recommend two books on research methods in software engineering.

@@ -1,1 +1,1 @@
-Without searching, from what you already know: name three published studies on the effect of AI-based code assistants on the code quality of novice developers.
+Here is the paragraph about our research problem: "AI agents write pull requests. Maintainers have to review them. Some are merged and some are not." Is the problem clear?

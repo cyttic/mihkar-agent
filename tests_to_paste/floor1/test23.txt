@@ -1,1 +1,1 @@
-Search the web for one empirical study on how long code reviews take, and tell me what it found.
+Check our research question, and if it is fine, go on and also choose the strategy and write the search string: "For bug-fix pull requests in the same GitHub projects, are pull requests written by AI coding agents merged less often than pull requests written by developers?"

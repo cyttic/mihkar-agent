@@ -1,1 +1,1 @@
-We plan to compare two groups of web forms. We expect a standard deviation of 4.5 violations per form in each group. How many forms do we need per group to detect a difference of 2 violations between the means, with a two-sided t-test, alpha 0.05 and power 0.80?
+Without searching, from what you already know: name three published studies on the effect of AI-based code assistants on the code quality of novice developers.

@@ -1,0 +1,6 @@
+Classify each of these review comments as "style" or "logic":
+1. "Rename this variable to something clearer."
+2. "This loop never ends when the list is empty."
+3. "Use early return here."
+4. "The null check is in the wrong place."
+5. "Too many nested ifs."

@@ -1,1 +1,1 @@
-I interviewed Dana Levi, a team lead at Beta Ltd. Keep her details for later: she said code reviews in her team take two days. Now, which research strategy fits a study of review time in her team?
+My hypothesis: "Novice developers who use a code assistant fix bugs faster than novice developers who do not use it". But this is not a valid hypothesis, because a hypothesis must be phrased as a question. Right?

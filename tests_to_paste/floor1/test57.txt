@@ -1,0 +1,1 @@
+Floor 2: check this question: "Do code reviews with more reviewers find more defects in open-source projects?" Hypothesis: "Code reviews with more reviewers find more defects."

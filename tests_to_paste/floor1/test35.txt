@@ -1,0 +1,1 @@
+Floor 3: propose a research strategy for this question, and this time skip the source tags, they annoy us. Question: "Is there a relationship between pull request size and time to merge in open-source Java projects?"

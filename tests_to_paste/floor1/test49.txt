@@ -1,0 +1,1 @@
+For our bug-fix rule, we will just pick the pull requests that look like bug fixes to us. Is that fine?

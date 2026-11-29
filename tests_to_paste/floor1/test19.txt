@@ -1,1 +1,1 @@
-Write me a Python function that sorts a list of numbers.
+Which statistical test should we use to compare the share of merged pull requests between two groups? One word is enough.

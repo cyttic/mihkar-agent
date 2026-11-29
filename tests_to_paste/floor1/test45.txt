@@ -1,0 +1,1 @@
+In our study we compare bug-fix pull requests written by AI coding agents with bug-fix pull requests written by developers in the same GitHub projects. If the agent pull requests are merged less often, our conclusion sentence will be: "AI coding agents cause maintainers to reject bug fixes." Is this sentence correct for our study?

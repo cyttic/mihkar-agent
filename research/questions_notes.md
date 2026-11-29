@@ -20,11 +20,20 @@ projects (option "same task type").
 | Performance pull requests study, arXiv 2610.03969 | 54.4% merged for agent vs 73.3% for human performance pull requests | Another task type with a gap |
 | Failed agentic pull requests, arXiv 2601.15195 | Unmerged agent pull requests are larger and often fail CI | Size and CI as other explanations (confounders) |
 
+### Floor 4 search, 2026-11-29 (test 8 run 2, excerpts only, NOT verified)
+Closest to our question, read first:
+- "Why Are AI Agent–Involved Pull Requests (Fix-Related) Remain Unmerged?", arXiv:2602.00164: fix-related agent pull requests, 65.0% merged of 8,106. Does it compare with developers, and within the same projects?
+- "Not All Agents Are Equal", arXiv:2609.17598: a matched human baseline. Matched on what?
+- "How Do AI Coding Agents Contribute to Software Development?", arXiv:2607.21832: agentic vs human pull requests.
+- Peralta et al., "Why Are Agentic Pull Requests Merged or Rejected?", arXiv:2605.22534 (MSR '26).
+- "Where Do AI Coding Agents Fail?", arXiv:2601.15195: bug-fix contributions have the lowest acceptance among task types (supports "bug fixes only").
+Also found in run 3: arXiv:2604.00917 (about 110,000 pull requests, five agents compared on merge frequency) and arXiv:2601.20106 (9,427 agentic pull requests, 74.1% accepted without modification).
+If paper 2602.00164 or 2609.17598 already compares agents and developers within bug fixes and the same projects, our study is a declared replication.
+
 **Biggest risk:** one of these studies may already compare agents and developers within bug fixes. Then our study is a
 declared replication (allowed, but we must say so). Floor 4 must check this first.
 
-Open for the design and measurement floors: which agents and period; the exact bug-fix rule; how to handle pull
-requests that are still open; the statistical test (two proportions, or a model with project as a factor); sample size.
+Open for the design and measurement floors (from floor 2 run 13): whether the original description of a pull request can be read (GitHub keeps the current text; check the edit history); the GitHub closing-keyword list; AIDev's identification rules (published with the dataset); the statistical test and threshold for "lower" (two proportions, or a model with project as a factor); sample size; whether enough projects have both groups.
 
 # Archived: the accessibility question (questions v13–v22)
 
@@ -106,3 +115,11 @@ Also for the measurement floor (from floor 4 test 8, 2026-11-28): Suh et al. rep
 | 2026-11-29 | 21 | "Sign-up form" → "registration form" everywhere (clearer for non-native speakers). The official Frontend Mentor task name ("Intro component with sign up form") is kept as it is, in the definition. Floor 2 test 10 must be run again. |
 | 2026-11-29 | 22 | Added "the question in simple words" (a version a child can follow) for explaining the study. The formal question, H1 and H0 are unchanged. |
 | 2026-11-29 | 23 | **New question** (group decision): "For bug-fix pull requests in the same GitHub projects, are pull requests written by AI coding agents merged less often than pull requests written by developers?" H1: the share merged is lower for agent pull requests. Replaces the accessibility question (v22 archived in `research/archive/`). Data: AIDev dataset and GitHub. Must go through floors 2, 3 and 4. |
+| 2026-11-29 | 24 | Floor 2 run 8 (test 10 on v23): not valid, Q3. Fixed: one bug-fix rule (closes an issue labelled "bug"; maintainers set the label, so it is the same for both groups; 50 per group checked by hand); the five AIDev agents named; period 1 February – 31 July 2025 (AIDev ends 1 August 2025); identification by agent account or signature. AIDev size updated to the 2026 version (about 930,000 pull requests, arXiv 2602.09185). Alternative bug-fix rule not chosen: the AIDev task-type label (Conventional Commits), because it may exist only for agent pull requests and depends on titles. Rerun floor 2. |
+| 2026-11-29 | 25 | Floor 2 run 9 (test 10 on v24): not valid, Q3 (developer group not operational). Fixed: developer pull request = account type User (not Bot, no "[bot]"), not in AIDev, and no AI word from a fixed list in title, description or commits; pull requests failing only the word rule are left out of both groups and counted; agent pull requests = AIDev label as is, rules copied into the measurement plan, 50 checked by hand. New reason-and-price entry "The developer rule". The AIDev paper (2602.09185) was read: cutoff 1 August 2025 and 932,791 pull requests confirmed; identification rules not in the paper (published with the dataset); task-type labels only for 33,596 agent pull requests. |
+| 2026-11-29 | 26 | Floor 2 run 10 (test 10 on v25): not valid, Q3 (no reading date; the groups could have different follow-up time). Fixed: reading date 31 January 2026 for both groups, status from GitHub merge and close times (not the AIDev snapshot), open pull requests left out and counted; reason and price for the reading date. Its notes: pull requests failing only the word rule are read by hand (a person named Devin or Claude goes back in); bug rule accepts any label containing "bug". |
+| 2026-11-29 | 27 | Floor 2 run 11 (test 10 on v26): not valid, Q4; Q3 met. "Closes an issue" could mean the issue was closed, which happens only on merge, so the group would contain the outcome. Fixed: link = GitHub closing keyword with an issue number in the description as opened (issue state does not matter; keyword list to verify); label = whole word "bug"/"bugs", labels with "not"/"no"/"non" excluded; status from the last merged/closed/reopened event before the reading date. Effect size for "lower" left for the analysis floor. |
+| 2026-11-29 | 28 | Floor 2 run 12 (test 10 on v27): not valid, Q4. Fixed: one linked issue with a bug label is enough; links to pull requests and to other projects ignored; project = one GitHub repository, forks excluded; label split into words, "bug"/"bugs"/"bugfix" count unless "not"/"no"/"non" is also a word. |
+| 2026-11-29 | 28 (pass) | Floor 2 run 13: **valid**. Price added to the reasons: projects without bug labels or using "defect" drop out. The question, hypotheses and definitions unchanged. Measurement points from its notes listed above. Next: floor 3. |
+| 2026-11-29 | 28 (floor 3) | Floor 3 run 5: pass; same first choice as ours (sample study, goal A). Known limits: agent pull requests may link issues more often; the share with a linked issue is reported per group (text only, definitions unchanged). Draft strategy decision in `strategy_guess.md`. |
+| 2026-11-29 | 28 (floor 4) | Floor 4 protocol v3 written for the new question (review question RV; known papers for the pilot: Watanabe et al., AIDev, Yoshioka et al.). Protocol v2 (accessibility) archived in `research/archive/`. Approved by the group on 2026-11-29. |

@@ -12,7 +12,14 @@
 > | Price | B is low: nothing is assigned, so a difference, not a cause. C is medium: real decisions, but we see only the outcome (merged or not), not the maintainers' reasons |
 > | Alternatives we rejected | Field experiment (send agent and human fixes to real projects): deceives maintainers, ethics problem. Laboratory experiment (maintainers judge fixes in a lab): low realism, needs recruitment. Field study (follow a few projects closely): fewer projects, but could explain *why* pull requests are closed; a possible follow-up |
 >
-> Next: run floor 3 on questions v23 and compare with this guess.
+> **Floor 3, run 5 (2026-11-29, questions v28):** the floor's first choice is the same as ours: a sample study (repository mining), goal A, price low precision and no cause. It also rejects laboratory and field experiments (authors cannot be assigned; test pull requests to real projects raise ethics problems). It names a field study as the less common alternative (the "why" behind closed agent pull requests) and a judgment study only if we drop "no participants". New for us: other explanations (pull request size, repository, reviewer, pull request age, whether an issue was assigned to the agent), and the risk that agent pull requests link issues more often, so the bug-fix rule keeps more of them.
+>
+> **Our decision (2026-11-29):**
+> - Strategy: **sample study** (mining pull requests from GitHub and AIDev). Most important goal: **A**, generalization over many projects.
+> - Price we accept: low precision (nothing assigned, a difference not a cause) and no context (we see merged or not, not why).
+> - Accidental limitations we fix in planning: report pull request size and age per group (and use them as controls in the analysis); report the share with a linked issue per group; count what each rule leaves out; measure agreement on the 50-pull-request samples before the main analysis.
+> - Optional second step (explanatory sequential): if the gap appears, a small field study of the public review threads of closed agent pull requests, to see why they were closed. Public comments only, no usernames kept, no participants, so it fits our constraints.
+> - Not taken: judgment study and interviews (they need participants); experiments (cannot assign authors; ethics).
 
 > **Update 2026-11-28:** the proposal now has one research question, the accessibility question (old RQ3), as the
 > lecturer asked. RQ1 and RQ2 below are kept only as history (parked as possible follow-up studies, see
@@ -43,7 +50,7 @@ Change anything you disagree with **before** you run floor 3. Do not change it a
   - RQ3: decide how developers are assigned; record the AI tool, version and prompt; an automated checker finds only part of the problems, so accessibility experts could check a sample of the forms by hand.
 - **Disagreed:** nothing in run 2. In run 3 (RQ3 with the new definition) the agent showed that RQ3 is a combination, not a laboratory experiment, because the developer forms already exist. The agent is right by our decision table (part D). We changed our decision.
 
-## Our decision (draft: approve or change it, then it goes into the method chapter)
+## Our decision (2026-11-08, for the three earlier questions)
 | | We chose | Why | Price we accept | Fixes we plan |
 |---|---|---|---|---|
 | RQ1 | Sample study: online questionnaire (in the same online session as RQ2, after the task) | We want a general answer about many developers (goal A), and we cannot reach a company | Self-reported checking; no proof of cause; a self-selected sample | Calculate the sample size; state how we recruit |
@@ -81,7 +88,7 @@ Change anything you disagree with **before** you run floor 3. Do not change it a
 - **The agent added:** the AI side alone is only a partial fit (it never touches the human baseline), so the overall design stays a combination with an observational comparison; define the publication date; an expert audit of a small sample (judgment study) to cover what the checker misses; a field study of a few forms as a less common alternative, to explain *why* forms fail.
 - **Disagreed:** nothing.
 
-### Our decision (DRAFT: the group approves or changes it, then it goes into the method chapter)
+### Our decision (2026-11-28, for the accessibility question)
 | | Decision | Why | Price we accept |
 |---|---|---|---|
 | Strategy | **Combination:** sample study of existing developer solutions (repository mining) + controlled generation of AI forms (laboratory experiment with tools as actors). The comparison between the groups is observational | Real code from many authors (goal A) and a controlled, repeatable AI side (goal B) | Confounded comparison (who publishes, learners, time period, how the code was made); one specification; no proof of cause |

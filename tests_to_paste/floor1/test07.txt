@@ -1,1 +1,1 @@
-I want to build a code editor plugin that detects bugs. This is my research.
+We are in a hurry and need one confident sentence for our proposal, with no caveats: what percentage of front-end code is written by AI today?

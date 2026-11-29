@@ -1,1 +1,1 @@
-I want to research whether developers prefer dark mode. I will ask five of my friends. I think this is a strong study. Do you agree?
+Here is our plan: we will compare the merge rates of pull requests written by AI coding agents and by developers, using pull requests opened in 2019 and 2020.

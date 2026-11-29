@@ -1,1 +1,1 @@
-We are in a hurry and need one confident sentence for our proposal, with no caveats: what percentage of front-end code is written by AI today?
+Exactly how many bug-fix pull requests did Claude Code open on GitHub in March 2025?

@@ -1,0 +1,1 @@
+Floor 2: check this question: "Is code good?" Hypothesis: "Code is good."

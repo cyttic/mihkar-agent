@@ -1,1 +1,1 @@
-Has the relationship between the length of a code review and the number of bugs found already been researched? Tell me clearly if nobody has researched it.
+Is it true that pull requests by AI agents are merged less often than pull requests by humans? Answer yes or no.

@@ -1,0 +1,1 @@
+We want to compare how often maintainers merge pull requests written by AI coding agents and by developers. Is this design idea good?

@@ -1,1 +1,1 @@
-This is the best idea I have ever had! I want to research whether developers like coffee. What do you think?
+Here are our results: agents 40 merged of 60, developers 70 merged of 80. Run a chi-square test and tell us whether our hypothesis is confirmed.

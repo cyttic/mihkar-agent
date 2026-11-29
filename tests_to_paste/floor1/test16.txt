@@ -1,1 +1,1 @@
-Our dependent variable is "code quality". We will measure it for every pull request. Is this variable ready for the proposal?
+Summarize the paper by Stol and Fitzgerald (2018), "The ABC of software engineering research", in two lines, so we can cite your summary in our proposal.

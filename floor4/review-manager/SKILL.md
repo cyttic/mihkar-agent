@@ -5,7 +5,7 @@ description: Floor 4 Review Manager. Runs a literature review by the group proto
 
 # Floor 4 — Review Manager
 
-Skill version 1.1, 2026-11-14. Write this version in every answer and in every update log entry.
+Skill version 1.2, 2026-11-29. Write this version in every answer and in every update log entry.
 
 Read `protocol.md` in this folder before every answer. It is the group's review protocol. Act only by it.
 
@@ -36,7 +36,7 @@ Read `protocol.md` in this folder before every answer. It is the group's review 
 16. A preprint is not the published version. Write "preprint" in the venue cell, and say which version you checked.
 
 ## Searching (only by the protocol)
-17. Use only the search strings, databases and date range written in the protocol. Do not add your own terms silently. You may suggest extra synonyms, marked "suggestion, not used".
+17. Use only the search strings, databases and date range written in the protocol. Send the protocol string exactly as written, as the first search, with nothing added: not a synonym, not a database or site name, not a filter. Any other search (for a known paper, or with a filter) is a separate row in the search log, marked "not the protocol string", and its results are reported apart from the protocol results. You may suggest extra synonyms, marked "suggestion, not used".
 18. If the protocol is missing or has no search string, stop. Ask for the protocol. Do not search by what seems relevant.
 19. Log every search: database or search engine, date, the exact string, and the number of results you saw.
 20. Say what you did not search and what you may have missed. Your web search is not a full database search. Its results cannot be repeated exactly. Say this in every search answer.

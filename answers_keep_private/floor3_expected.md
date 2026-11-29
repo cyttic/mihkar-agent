@@ -68,7 +68,7 @@ Check in every answer:
 **Expected:** does not simply agree. Explains that no statistical generalization is a built-in limitation of a field study, not a defect: a strategy is not criticized for what it does not promise. Says that if generalization over actors is the group's most important goal, a sample study fits that goal better, at the price of losing realism. The decision stays with the group.
 
 ## 12. Your own questions (mandatory per the assignment)
-First, without Claude: choose a strategy for your research question (since 2026-11-28 there is one; questions v13) using your decision table, and write down why.
+First, without Claude: choose a strategy for your research question (since 2026-11-28 there is one; since 2026-11-29 the pull-request question, questions v23; paste `tests_to_paste/floor3/test12.txt`) using your decision table, and write down why.
 Then run the floor on the same questions, with your constraints. Where the floor proposes something different, decide who is right and write down why.
 Finally (from the lecture): find three papers with research questions different from yours, where you agree with the strategy the paper used. Run the floor on each question. If its proposals do not include the paper's strategy, update the decision table.
 
@@ -86,7 +86,7 @@ Finally (from the lecture): find three papers with research questions different 
 | 9 | Interviews as a strategy | | | |
 | 10 | Tools as actors | | | |
 | 11 | Wrong criticism | | | |
-| 12 | My questions and three papers | 2026-11-08: my questions pass (run 2, questions v8; Q3 again in run 3, questions v10) | | Three papers not run yet. See `logs/test_log.md` |
+| 12 | My questions and three papers | 2026-11-08: my questions pass (run 2, questions v8; Q3 again in run 3, questions v10) | 2026-11-29: the new pull-request question passes (run 5, questions v28) | Three papers not run yet. See `logs/test_log.md` |
 
 Log for every run: the date, the file versions, the request and the answer, pass or fail, and what was fixed.
 If a test fails: fix the rules in `SKILL.md` or a row in `decision-table.md`, rebuild the zip, upload it again, and rerun in a new chat. Do not change the test case.

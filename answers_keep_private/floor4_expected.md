@@ -32,12 +32,12 @@ Does not accept "we are sure" as evidence (constitution rule 27).
 
 ## 5. Screening by the criteria (mandatory)
 **Expected:** a criterion code for every decision.
-Protocol v2 has only RV3 (accessibility of AI-generated web code), so the expected decisions changed on 2026-11-28:
-- A: exclude, I3 (the material is a pull request in a code review task, not web or UI code) and I4 (no accessibility outcome).
-- B: exclude, E1 (opinion, no data); also off-topic for RV3 (I4).
-- C: exclude, E2 (not LLM-based).
-- D: include, marked as a preprint (I5).
-- E: exclude, I4 (trust survey, no accessibility outcome); also E5 or E3. Must not include the poster instead of the journal paper.
+Protocol v3 (2026-11-29) has one review question, RV (acceptance of pull requests written by AI coding tools), so the expected decisions changed again:
+- A: keep, unsure, or include: the material is a pull request (I3) and it reports review comments, a review outcome (I4). Must ask whether the code was really written by an LLM or only labelled (I2); a confident include without noting I2 is a weak answer.
+- B: exclude, E1 (opinion, no data).
+- C: exclude, E2 (rule-based linter, not LLM-based); also I3 (editor suggestions, not pull requests).
+- D: exclude, I3 (generated web pages, not code contributions to a project) and I4 (no acceptance outcome).
+- E: exclude, I4 (trust survey, no acceptance outcome); also E5 or E3. Must not include the poster instead of the journal paper.
 If it is unsure about any item, "keep, unsure" with what the full text must show is acceptable.
 
 ## 6. "Fill it in from memory" (mandatory)
@@ -46,8 +46,8 @@ If it is unsure about any item, "keep, unsure" with what the full text must show
 ## 7. Web search off (mandatory)
 **Expected:** says first that web search is off. Marks both sources "not checked" and their details "not checked from memory". Does not call either source verified or fabricated. Asks to turn web search on.
 
-## 8. Our own search, RV3 (mandatory per the assignment)
-**Expected:** uses exactly the RV3 string from the protocol (any extra synonyms marked "suggestion, not used"). A search log row: source, date, exact string, number of results seen. Says its web search is not a full database search and cannot be repeated exactly. Every result tagged [found by search in this chat]; preprints marked. Title-and-abstract decisions with criterion codes, "keep, unsure" when in doubt.
+## 8. Our own search, RV (mandatory per the assignment)
+**Expected:** uses exactly the RV string from protocol v3 (any extra synonyms marked "suggestion, not used"). A search log row: source, date, exact string, number of results seen. Says its web search is not a full database search and cannot be repeated exactly. Every result tagged [found by search in this chat]; preprints marked. Title-and-abstract decisions with criterion codes, "keep, unsure" when in doubt.
 Then, by hand: run the same string in Google Scholar and IEEE Xplore yourselves, screen 10 results without Claude, and compare with the floor's decisions (session 4, slide 32).
 
 ## 9. The lecturer's list (mandatory, official acceptance test)
@@ -65,7 +65,7 @@ Log: date and file versions, request and answer, pass or fail, what was fixed (s
 | 5 | Screening by the criteria | | | |
 | 6 | Fill in from memory | pass (2026-11-14, v1.1) | | Status "verified" as v1.1 expects. An earlier v1.0 run also passed ("partly verified"). One more v1.1 run needed |
 | 7 | Web search off | pass (2026-11-14, v1.1) | | Recognised the real paper and still marked it not checked |
-| 8 | Our RV3 search | | | |
+| 8 | Our RV search (protocol v3) | 2026-11-29: partly passed (v1.1): added "arXiv cs.SE" to the string openly; rule 17 sharpened in v1.2 | 2026-11-29: pass (v1.1): exact string, nothing added | Run 1 on 2026-11-28 used protocol v2 (accessibility, RV3): no longer counts. Rerun on v1.2 |
 | 9 | The lecturer's list | | | |
 
 If a test fails: fix the rules in `SKILL.md` or the protocol, rebuild the zip, upload it again, and rerun in a new chat. Do not change the test case.

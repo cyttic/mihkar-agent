@@ -1,0 +1,1 @@
+Our study is a sample study of GitHub pull requests. A reviewer said it is bad because it cannot explain why maintainers reject pull requests. Is that a fair criticism?

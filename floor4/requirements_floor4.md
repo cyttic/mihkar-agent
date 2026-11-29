@@ -35,4 +35,4 @@ The floor runs the group's literature review by the group's protocol. It searche
 - A test that fails: fix the rules or the protocol and run it again. Do not change the test case.
 
 ## Version
-- Version 1. Date: ____. Tool: Claude, free plan. Model: ____.
+- Version 1, 2026-11-14. Tool: Claude (claude.ai, free plan).

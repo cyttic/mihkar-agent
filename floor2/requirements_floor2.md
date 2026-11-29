@@ -27,4 +27,4 @@ The floor checks research questions and hypotheses that the researcher wrote. It
 - For every test that fails: fix the criteria or the rules, and run it again.
 
 ## Version
-- Version 1. Date: ____. Tool: Claude, free plan. Model: ____.
+- Version 1, 2026-11-08. Tool: Claude (claude.ai, free plan).
