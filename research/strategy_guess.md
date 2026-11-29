@@ -1,5 +1,19 @@
 # Our Strategy Guess for Floor 3 (not for pasting into claude.ai)
 
+> **Update 2026-11-29: new question (questions v23).** "For bug-fix pull requests in the same GitHub projects, are pull
+> requests written by AI coding agents merged less often than pull requests written by developers?" Everything below
+> this box is about the old questions (history). Our guess for the new question, made before running floor 3:
+>
+> | | Our guess |
+> |---|---|
+> | Strategy | **Sample study**: mining existing pull requests from many GitHub projects (the AIDev dataset plus GitHub data) |
+> | Most important goal | A, generalization: many projects, agents and developers |
+> | Why | The behaviour already happened and is recorded by GitHub; nothing needs to be manipulated; no participants |
+> | Price | B is low: nothing is assigned, so a difference, not a cause. C is medium: real decisions, but we see only the outcome (merged or not), not the maintainers' reasons |
+> | Alternatives we rejected | Field experiment (send agent and human fixes to real projects): deceives maintainers, ethics problem. Laboratory experiment (maintainers judge fixes in a lab): low realism, needs recruitment. Field study (follow a few projects closely): fewer projects, but could explain *why* pull requests are closed; a possible follow-up |
+>
+> Next: run floor 3 on questions v23 and compare with this guess.
+
 > **Update 2026-11-28:** the proposal now has one research question, the accessibility question (old RQ3), as the
 > lecturer asked. RQ1 and RQ2 below are kept only as history (parked as possible follow-up studies, see
 > `questions_notes.md`). The RQ3 decision below still holds. The question was reworded (questions v14: one question, H1 one-sided with a

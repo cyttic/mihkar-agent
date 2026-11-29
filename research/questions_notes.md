@@ -4,6 +4,30 @@ The questions themselves are in `questions.md`. That file is pasted as is into e
 This file holds what the agent must not see before it checks: our own analysis, open issues and the history.
 Drafted together with Claude, then chosen and edited by the group.
 
+## The current question (questions v23, 2026-11-29)
+The group did not like the accessibility question (too complex to explain) and chose a new one from four options:
+**are pull requests written by AI coding agents merged less often than pull requests written by developers?** A web
+search on 2026-11-29 showed this is already well studied, so the group added two controls: bug fixes only, and the same
+projects (option "same task type").
+
+### What the search found (2026-11-29, search snippets only, NOT verified; floor 4 checks every one)
+| Source | What the snippet said | Use |
+|---|---|---|
+| Watanabe et al., "On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub", arXiv 2509.14745 (accepted at TOSEM) | 567 Claude Code pull requests in 157 projects: 83.8% merged vs 91.0% for human pull requests (475/567 vs 516/567), chi-squared significant; most rejections due to project context, not code flaws | The closest earlier result; the reason for H1 |
+| Li et al. 2025, AIDev dataset, arXiv 2507.15003 | About 456,000 pull requests by five agents (Codex, Devin, Copilot, Cursor, Claude Code) in 61,000 repositories | Our data source for agent pull requests |
+| A task-stratified study on AIDev-POP (arXiv 2602.08915 or 2602.02345, check which) | Documentation 82.1% vs new features 66.1% accepted; task type matters more than the agent | The reason for "bug fixes only" |
+| Yoshioka et al., MSR '26, arXiv 2601.18749 | Agentic pull requests merge less often than human ones (cites Li et al.) | Supports H1 |
+| Performance pull requests study, arXiv 2610.03969 | 54.4% merged for agent vs 73.3% for human performance pull requests | Another task type with a gap |
+| Failed agentic pull requests, arXiv 2601.15195 | Unmerged agent pull requests are larger and often fail CI | Size and CI as other explanations (confounders) |
+
+**Biggest risk:** one of these studies may already compare agents and developers within bug fixes. Then our study is a
+declared replication (allowed, but we must say so). Floor 4 must check this first.
+
+Open for the design and measurement floors: which agents and period; the exact bug-fix rule; how to handle pull
+requests that are still open; the statistical test (two proportions, or a model with project as a factor); sample size.
+
+# Archived: the accessibility question (questions v13–v22)
+
 ## Why one question (decision of 2026-11-28)
 The lecturer asked for **one** focused research question (session of 18 November 2026: "one, I did not ask for more
 than one"). We kept the accessibility question (old RQ3) because:
@@ -50,6 +74,7 @@ difference is real after reading the full papers, especially the form benchmark.
 
 ## Parked questions (possible follow-up studies, not part of the proposal)
 - Old RQ1: Is developers' trust in AI related to how much of its code they check? Parked: likely to be seen as trivial, and "checking" was self-reported.
+- Accessibility of AI-generated web forms (questions v13–v22, archived in `archive/questions_v22_accessibility.md`): replaced on 2026-11-29; the group found it too complex to explain.
 - Old RQ2: Do reviewers report a different number of defects when code is labelled as AI-generated? Parked: it rests on code review finding defects, which the lecturer questioned; the direction of the hypothesis had no basis yet.
 
 Left for the design and measurement floors: the AI assistants and their versions, the prompts, the axe-core version and settings, the number of forms per group (sample size).
@@ -76,3 +101,8 @@ Also for the measurement floor (from floor 4 test 8, 2026-11-28): Suh et al. rep
 | 2026-11-28 | 16 | Floor 2 run 7 (test 10 on v15): valid. Acted on its two flags: the reason for a neutral question with a directional H1 is now written in the file (it was a group decision in v5 but not stated); the reason for H1 no longer calls labels ARIA (native HTML labels are not ARIA; Suh et al. report only the ARIA weakness). The repeatability of axe-core marked "to verify". Wording of the question, H1 and H0 unchanged. |
 | 2026-11-28 | 17 | From floor 3 run 4: publication date defined (repository creation date recorded by GitHub, not commit dates); how solutions are listed and excluded, fixed in advance. Definitions only: wording of the question, H1 and H0 unchanged, so the floor 2 pass (run 7) holds. |
 | 2026-11-28 | 18 | Reasons table: new row "Web code, not mobile or desktop apps" (user-interface code; one numbered standard and automated checkers; public same-task data from before AI; comparable with Suh et al.). Wording of the question, H1 and H0 unchanged. |
+| 2026-11-29 | 19 | Simpler English for the lecturer and the team (not native English speakers). Same meaning, simpler words: "specification" → "task", "AI code assistant" → "AI coding tool", "accessibility violation" → "accessibility problem" (the definition says axe-core calls it a "violation"), "mean … per form is higher" → "more … on average", "generally available" → "open to everyone". The population and context stay in the question (the floor 2 Q6 lesson of run 6). Definitions and reasons rewritten in short sentences; the date definition now has its own row. Floor 2 test 10 must be run again on the new wording. |
+| 2026-11-29 | 20 | Shorter question, as the group asked: "For one sign-up form, do versions made by AI coding tools have a different number of accessibility problems than versions made by developers before AI coding tools were available?" Frontend Mentor, GitHub and 21 June 2022 moved to the definitions ("one sign-up form", "version", "before AI coding tools were available"). Risk: floor 2 rejected v14 on Q6 when the population was only in the definitions; this wording keeps the scope in short form ("one sign-up form", "developers before AI coding tools"). Floor 2 test 10 must be run again. |
+| 2026-11-29 | 21 | "Sign-up form" → "registration form" everywhere (clearer for non-native speakers). The official Frontend Mentor task name ("Intro component with sign up form") is kept as it is, in the definition. Floor 2 test 10 must be run again. |
+| 2026-11-29 | 22 | Added "the question in simple words" (a version a child can follow) for explaining the study. The formal question, H1 and H0 are unchanged. |
+| 2026-11-29 | 23 | **New question** (group decision): "For bug-fix pull requests in the same GitHub projects, are pull requests written by AI coding agents merged less often than pull requests written by developers?" H1: the share merged is lower for agent pull requests. Replaces the accessibility question (v22 archived in `research/archive/`). Data: AIDev dataset and GitHub. Must go through floors 2, 3 and 4. |

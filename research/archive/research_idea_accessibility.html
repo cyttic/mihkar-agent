@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Research Idea — Accessibility of AI-Generated Web Forms</title>
+<style>
+  @page { size: A4; margin: 16mm 17mm 15mm 17mm; }
+  body { font-family: "DejaVu Serif", Georgia, serif; font-size: 10pt; line-height: 1.32; color: #111; margin: 0; }
+  h1 { font-size: 15pt; margin: 0 0 2pt 0; }
+  .meta { font-size: 9pt; color: #444; margin-bottom: 8pt; border-bottom: 1px solid #999; padding-bottom: 5pt; }
+  h2 { font-size: 11.5pt; margin: 9pt 0 3pt 0; }
+  h3 { font-size: 10pt; margin: 6pt 0 1pt 0; }
+  p { margin: 2pt 0 4pt 0; }
+  ul { margin: 2pt 0 4pt 0; padding-left: 15pt; }
+  li { margin: 1pt 0; }
+  .q { margin: 4pt 0 5pt 0; }
+  .q b { display: inline; }
+  .def { font-size: 9.2pt; color: #333; }
+  tr { page-break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; font-size: 8.8pt; margin: 3pt 0 5pt 0; }
+  th, td { border: 1px solid #888; padding: 3pt 4pt; vertical-align: top; text-align: left; }
+  th { background: #eee; }
+  .note { font-size: 8.6pt; color: #444; }
+  .tag { font-size: 8.4pt; color: #555; font-style: italic; }
+</style>
+</head>
+<body>
+
+<h1>Research Idea: Accessibility of AI-Generated Web Forms</h1>
+<div class="meta">
+Research Methods in Software Engineering, Prof. Shlomo Mark · Draft of 28 November 2026 · Group: ____________________<br>
+This is a research proposal. We plan the study; we do not run it in this course.
+</div>
+
+<h2>1. The problem</h2>
+<p><b>What bothers us.</b> Today developers write a large part of their web code with AI coding tools. Web forms (registration, log-in, payment) are where people with disabilities often get stuck. A field without a label, or an error message that a screen reader cannot read aloud, stops the whole task. If forms made by AI are less accessible, these people pay the price. The team may not notice, because the form works for everyone else.</p>
+<p><b>What is already known.</b> The closest study we found (Suh, Tafreshipour, Malek and Ahmed, 2025, arXiv preprint 2503.15885) compared web code from two AI models with code written by people. Its abstract reports a mixed result: the AI code was often better on simple features (colour contrast, text for images) and worse on complex ones (ARIA attributes: code that tells a screen reader what an element is and what state it is in).</p>
+<p><b>What is not known.</b> Whether this result holds when the human side is many different developers who all built <i>the same form from the same task</i>, before AI tools existed. Our study partly repeats the comparison with this different human group.</p>
+<p class="tag">Status of the claims: the Suh et al. abstract was read; the full paper and the other close studies are checked in the review floor (floor 4), which also confirms that the gap is real.</p>
+
+<h2>2. Research question and hypotheses</h2>
+<div class="q">
+<b>RQ. For one registration form, do versions made by AI coding tools have a different number of accessibility problems than versions made by developers before AI coding tools were available?</b><br>
+H1: For this registration form, versions made by AI coding tools have more accessibility problems on average than versions made by developers before AI coding tools were available.<br>
+H0: For this registration form, versions made by AI coding tools do not have more accessibility problems on average than versions made by developers before AI coding tools were available.<br>
+<span class="def"><b>Why we expect more problems.</b> The closest study found AI code better on simple features (colour contrast, text for images) and worse on complex ones (ARIA). A form needs error messages that a screen reader reads aloud, and fields marked as "required" or "wrong"; these are usually built with ARIA. It also needs a label for each field, which is plain HTML. So for forms we expect more problems in the AI group. This is our inference from one study, which reports only the ARIA weakness; the review floor checks it. The question stays neutral on purpose, so it does not assume its answer; the expected direction belongs in H1.</span>
+</div>
+
+<table>
+<thead><tr><th style="width:24%">Term</th><th>Definition</th></tr></thead>
+<tr><td>One registration form</td><td>One public task on the Frontend Mentor website ("Intro component with sign up form"): a picture of the design and a text that lists the fields and the error messages. Both groups build their version from it.</td></tr>
+<tr><td>Version</td><td>One solution to the task: its HTML, CSS and JavaScript, opened in a browser.</td></tr>
+<tr><td>AI coding tool</td><td>A tool built on a large language model that writes code when you ask in normal language. At least two tools, each with its name, version and date of use.</td></tr>
+<tr><td>Version made by an AI coding tool</td><td>Written by the tool from the task, with prompts written before we start (several per tool). Nobody edits the code by hand.</td></tr>
+<tr><td>Version made by a developer</td><td>A solution to the same task put on GitHub before AI coding tools were available: before 21 June 2022, the day GitHub Copilot became open to all developers. We use the date GitHub recorded when the repository was created, not commit dates, which authors can change. One solution per developer.</td></tr>
+<tr><td>Developer</td><td>The person who put the solution on GitHub. This includes learners, not only professional developers.</td></tr>
+<tr><td>Accessibility problem</td><td>A place where a version breaks a WCAG 2.1 rule of level A or AA, as found by the automatic checker axe-core (fixed version, only WCAG 2.1 A and AA rules; axe-core calls it a "violation"). Each version is checked twice: when it first opens, and after pressing "submit" with empty fields, so the error messages appear. Each broken rule on each element counts once.</td></tr>
+</table>
+
+<h2>3. Strategy, reasoning and price</h2>
+<p>We use the eight research strategies of the ABC framework (Stol and Fitzgerald, 2018) and its three goals: <b>A</b> generalization over actors, <b>B</b> precision and control, <b>C</b> realism of context. No strategy maximizes all three, so each choice has a price.</p>
+
+<table>
+<thead><tr><th style="width:26%">Strategy</th><th style="width:37%">Why it fits (reasoning)</th><th style="width:37%">Price we accept</th></tr></thead>
+<tr>
+  <td><b>Combination:</b> a <b>sample study</b> of existing developer solutions on GitHub, plus controlled generation of AI versions (a <b>laboratory experiment</b> with tools as actors).</td>
+  <td>Real developer code from many authors (goal A), and a controlled, repeatable AI side: same task, same prompts, same checker (goal B). No human participants are needed.</td>
+  <td>The two groups come from different settings, so the comparison is observational, not an experiment: it can show a difference, not its cause. It is confounded by who publishes, by learners among the authors, and by how each form was made. Results hold for one challenge only.</td>
+</tr>
+</table>
+
+<h3>Risks we fix in planning (accidental limitations)</h3>
+<ul>
+  <li><b>Measurement:</b> one checker, named with its version, with the same settings for both groups. WCAG 2.1, not 2.2, because the developer forms were written before WCAG 2.2 existed. An automated checker finds only part of the problems, so we report this as a limitation and consider a second checker and a manual check of a sample by an accessibility expert. Problems are also reported for each WCAG rule, so opposite effects cannot hide in the total.</li>
+  <li><b>AI side:</b> named tools and versions; several prompts per tool, written before generation; the prompts do not ask for accessibility, because developers usually do not ask for it.</li>
+  <li><b>Developer side:</b> one solution per author; a rule, decided in advance, for solutions that do not render; a stricter check with only solutions from before 29 June 2021, when Copilot's limited preview began.</li>
+  <li><b>Sample size:</b> the number of forms per group is calculated before data collection (power analysis), and we check that enough solutions exist before the cutoff date.</li>
+  <li><b>Ethics:</b> no participants are recruited. We do not store usernames or other identifying details of the authors, and we ask the university ethics committee whether public repositories need approval.</li>
+</ul>
+
+<h2>4. Open points for the next floors</h2>
+<ul>
+  <li><b>Review (floor 4):</b> read the full papers of the close studies (including a benchmark of accessibility in LLM-generated form components), confirm that our human baseline is a real gap, and check the reason for the direction of H1. If an existing study already did the same comparison, our study becomes a declared replication.</li>
+  <li><b>Design and measurement:</b> choose the AI tools and the prompts, fix the axe-core version and settings, and calculate the sample size.</li>
+</ul>
+<p class="note">Two other questions (developers' trust and checking of AI code; the effect of an "AI-generated" label on code review) were parked as possible follow-up studies, to keep one focused question. Prepared with the help of Claude as a research assistant. The question, strategy and decisions were checked and chosen by the group.</p>
+
+</body>
+</html>
