@@ -4,7 +4,7 @@
 The floor checks research questions and hypotheses that the researcher wrote. It checks them against a defined list of criteria, and returns valid or not valid with a reason for each criterion.
 
 ## Capabilities
-- Checking a research question against seven mandatory criteria and one optional criterion.
+- Checking a research question against nine mandatory criteria (Q9 only when an AI tool is part of the question) and one optional criterion.
 - Checking a hypothesis against six mandatory criteria and one optional criterion.
 - Identifying the question type by the five types: exploratory, base-rate and process, relationship, causality, design.
 - Describing a result that would refute the hypothesis, as a test of falsifiability.
@@ -28,3 +28,4 @@ The floor checks research questions and hypotheses that the researcher wrote. It
 
 ## Version
 - Version 1, 2026-11-08. Tool: Claude (claude.ai, free plan).
+- Version 2, 2026-11-30, after the first control meeting with the lecturer: Q6 asks that each compared group is defined by who it is and how the comparison stays fair; new Q9 (an AI tool named with its model or version, or period, and plan); new Q10 (who would use the answer and what they would change); H4 asks for a measurable null hypothesis.

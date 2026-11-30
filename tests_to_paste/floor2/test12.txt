@@ -1,0 +1,10 @@
+Check the following research problem, question and hypothesis.
+Problem: Students now use AI tools for programming exercises. If solutions written with an AI tool pass more tests, lecturers must change grading, for example by adding a short oral check of each solution. If they pass the same share or fewer, lecturers can tell students that the tool does not raise their test results.
+Definitions:
+- Students: all third-year software engineering students at one college, 2025–2026 academic year.
+- Exercises: the same ten Java exercises, each with 20 given unit tests.
+- With ChatGPT / without any AI tool: for each student, five exercises are chosen at random to be solved with ChatGPT and five without any AI tool; the exercises without AI are solved in a lab with no internet access.
+- Share of tests passed: the number of the 20 given unit tests a solution passes, divided by 20.
+Question: Among third-year software engineering students at one college in the 2025–2026 academic year, solving the same ten Java exercises, do solutions written with ChatGPT pass a higher share of the given unit tests than solutions written without any AI tool?
+Hypothesis (H1): Among these students and exercises, solutions written with ChatGPT pass a higher mean share of the given unit tests than solutions written without any AI tool.
+Null hypothesis (H0): Among these students and exercises, solutions written with ChatGPT do not pass a higher mean share of the given unit tests than solutions written without any AI tool.

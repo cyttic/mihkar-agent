@@ -1,0 +1,9 @@
+Check the following research problem, question and hypothesis.
+Problem: In open-source projects, pull requests can wait days for a first review. If newcomers wait longer, maintainers can change how reviews are assigned, for example with a reviewer on duty for first pull requests. If newcomers do not wait longer, maintainers can keep the current assignment and look for other reasons why newcomers stop contributing.
+Definitions:
+- Projects: Python repositories on GitHub (forks excluded) with at least 100 pull requests opened between January and June 2025.
+- First review comment: the first comment, review or inline comment on the pull request by an account that is not the author and not a bot (account type "Bot", or a name ending in "[bot]").
+- Time to first review comment: hours from opening the pull request to its first review comment. Pull requests closed or merged with no review comment are left out, and their number is reported for each group.
+Question: In Python projects on GitHub with at least 100 pull requests opened between January and June 2025, is the median time to the first review comment longer for pull requests from newcomers than for pull requests from other contributors?
+Hypothesis (H1): In these projects and this period, the median time to the first review comment is longer for pull requests from newcomers than for pull requests from other contributors.
+Null hypothesis (H0): In these projects and this period, the median time to the first review comment is not longer for pull requests from newcomers than for pull requests from other contributors.

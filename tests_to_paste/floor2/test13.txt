@@ -1,0 +1,11 @@
+Check the following research problem, question and hypothesis.
+Problem: Many open-source Java projects on GitHub use continuous integration (CI). We want to know whether projects with CI and projects without CI differ in how often their builds break.
+Definitions:
+- Projects: Java repositories on GitHub (forks excluded) with a Maven or Gradle build file and at least 50 commits on the main branch between January and June 2025.
+- Uses CI: the repository contains a GitHub Actions workflow file on 1 January 2025.
+- Broken build: a commit on the main branch, between January and June 2025, after which the project no longer compiles with its own build file.
+- Share of breaking commits: broken-build commits divided by all main-branch commits of the project in the period.
+- Fair comparison: projects with and without CI are compared inside the same band of project size (number of main-branch commits in the period) and project age (years since the repository was created).
+Question: In Java projects on GitHub with at least 50 main-branch commits between January and June 2025, is the share of breaking commits lower in projects that use CI than in projects that do not?
+Hypothesis (H1): In these projects and this period, the share of breaking commits is lower in projects that use CI than in projects that do not.
+Null hypothesis (H0): In these projects and this period, the share of breaking commits is not lower in projects that use CI than in projects that do not.

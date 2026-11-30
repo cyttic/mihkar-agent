@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <title>Research Idea — Are AI Agents' Bug Fixes Accepted Less Often?</title>
 <style>
-  @page { size: A4; margin: 16mm 17mm 15mm 17mm; }
-  body { font-family: "DejaVu Serif", Georgia, serif; font-size: 10pt; line-height: 1.32; color: #111; margin: 0; }
+  @page { size: A4; margin: 12mm 14mm 11mm 14mm; }
+  body { font-family: "DejaVu Serif", Georgia, serif; font-size: 9.6pt; line-height: 1.28; color: #111; margin: 0; }
   h1 { font-size: 15pt; margin: 0 0 2pt 0; }
   .meta { font-size: 9pt; color: #444; margin-bottom: 8pt; border-bottom: 1px solid #999; padding-bottom: 5pt; }
   h2 { font-size: 11.5pt; margin: 9pt 0 3pt 0; }
@@ -36,6 +36,7 @@ This is a research proposal. We plan the study; we do not run it in this course.
 <p><b>What bothers us.</b> AI coding agents now write code and open pull requests on GitHub by themselves. The maintainers of a project must read each pull request and decide: merge it or close it. If agent pull requests are closed more often, the maintainers spend time on code that is thrown away, and the agents are less useful than they look.</p>
 <p><b>What is already known.</b> Several studies found that agent pull requests are merged less often than developer pull requests. For example, Watanabe et al. (arXiv 2509.14745, accepted at TOSEM) found 83.8% merged for Claude Code pull requests and 91.0% for developer pull requests. A public dataset, AIDev (2026 version), holds about 930,000 agent pull requests, up to 1 August 2025. One study found that the task type changes the merge rate a lot (documentation 82.1%, new features 66.1%).</p>
 <p><b>What is not known.</b> Whether agent pull requests are still merged less often when the task is the same (<i>bug fixes only</i>) and the projects are the same. A comparison that mixes task types can hide or create a difference.</p>
+<p><b>Who will use the answer.</b> Maintainers: if agent bug fixes are merged less often, even inside the same project and among people with the same experience in it, they have a reason to set rules for agent pull requests (a test that shows the bug, a named person who answers for it) and to plan review time; if not, rules that block agent bug fixes are not supported. Teams: whether bug fixes are a task to give to agents. Agent makers: where agent bug fixes fail. Researchers: whether comparisons that mix tasks overstate the gap.</p>
 <p class="tag">Status of the claims: found by search, only snippets read. The full papers are checked in the review floor (floor 4), which also checks whether a study already compared within one task type.</p>
 
 <h2>2. Research question and hypotheses</h2>
@@ -52,7 +53,8 @@ H0: For bug-fix pull requests in the same GitHub projects, the share of pull req
 <tr><td>Pull request</td><td>A request, on GitHub, to add a set of code changes to a project. The maintainers merge it or close it without merging.</td></tr>
 <tr><td>Share merged</td><td>Merged pull requests divided by pull requests that were merged or closed on one reading date for both groups, 31 January 2026 (from GitHub's merge and close times). Still open on that date: left out and counted.</td></tr>
 <tr><td>AI coding agent</td><td>A tool that gets a task in normal language, writes the code and opens the pull request by itself The five agents in the AIDev dataset: OpenAI Codex, Devin, GitHub Copilot coding agent, Cursor, Claude Code.</td></tr>
-<tr><td>Written by an agent / by a developer</td><td>Agent: labelled as such in the AIDev dataset; 50 checked by hand. Developer: same projects and period, account type "User" (not a bot), not in AIDev, and no AI word (Copilot, Codex, Claude, GPT…) in the title, description or commits.</td></tr>
+<tr><td>Written by an agent / by a developer</td><td>Agent: labelled as such in the AIDev dataset; 50 checked by hand. Developer: same projects and period, account type "User" (not a bot), not in AIDev, and no AI word (Copilot, Codex, Claude, GPT…) in the title, description or commits. The five agents as used in February–July 2025; model version and plan are not recorded, so results are also given per agent.</td></tr>
+<tr><td>Experience in the project</td><td>For the person behind the pull request (its author; for an agent pull request, the person who gave the agent the task): pull requests merged in the same project before this one. Bands: newcomer (0), occasional (1–9), regular (10 or more). The groups are compared inside the same band.</td></tr>
 <tr><td>Bug-fix pull request</td><td>Its description links an issue with a GitHub closing keyword ("fixes #123"), and that issue has a "bug" label (whole word). Only the link counts, not whether the issue was closed, because GitHub closes the issue only on merge. One rule for both groups; two of us check 50 per group by hand.</td></tr>
 <tr><td>Same projects, period</td><td>Only projects with both agent and developer bug-fix pull requests opened from 1 February to 31 July 2025.</td></tr>
 </table>
@@ -83,9 +85,9 @@ H0: For bug-fix pull requests in the same GitHub projects, the share of pull req
 <h3>Analysis plan</h3>
 <ul>
   <li><b>Formula:</b> share merged = merged ÷ (merged + closed) on the reading date, for each group. H1: the agent share is lower.</li>
-  <li><b>Main test:</b> the Cochran–Mantel–Haenszel test, one-sided, significance level 0.05: one count per project, combined, so both groups are always compared inside the same project. We reject H0 if the combined odds ratio (agent ÷ developer) is below 1 and p &lt; 0.05.</li>
+  <li><b>Main test:</b> the Cochran–Mantel–Haenszel test, one-sided, significance level 0.05: one count per project and experience band, combined, so both groups are always compared inside the same project and among people with the same experience in it. We reject H0 if the combined odds ratio (agent ÷ developer) is below 1 and p &lt; 0.05.</li>
   <li><b>Size of the difference:</b> the two shares and their difference in percentage points; the Mantel–Haenszel odds ratio with a 95% confidence interval.</li>
-  <li><b>Extra checks:</b> a one-sided two-proportion z-test over all projects together; a logistic regression (merged ~ agent or developer + project + pull request size + project age).</li>
+  <li><b>Extra checks:</b> a one-sided two-proportion z-test over all projects together; a logistic regression (merged ~ agent or developer + project + experience + pull request size + project age).</li>
   <li><b>Sample size:</b> for a difference of 5 percentage points, one-sided, 0.05, power 0.80. <span class="tag">[sources to verify: Agresti, Categorical Data Analysis; NIST/SEMATECH e-Handbook]</span></li>
 </ul>
 
