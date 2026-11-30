@@ -7,7 +7,7 @@ decides and is responsible for every claim, number and source.
 - **Platform:** Claude (free plan), one Claude **Project** plus **Skills**.
 - **Language of the agent:** English, short and plain sentences (approved by the lecturer).
 - **Status (29 November 2026):** floors 1–4 are built. Constitution v3 has 61 rules and 61 acceptance tests, one for every rule
-  (to run). Floor 4 (review manager) passes its tests so far; protocol v3 (one review question, for the pull-request question) is approved. The proposal has **one** research question, as the lecturer asked; it was replaced on 29 November (pull requests
+  (to run). Floor 4 (review manager) passes its tests so far; protocol v4 (one review question, for the pull-request question) is approved. The proposal has **one** research question, as the lecturer asked; it was replaced on 29 November (pull requests
   by AI agents) and must go through floors 2–4. Floors 5–13 follow the course.
 
 ## Our research

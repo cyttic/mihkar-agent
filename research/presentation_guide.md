@@ -68,7 +68,7 @@ pull requests written by developers.
 | # | He may ask | Our answer |
 |---|---|---|
 | 10 | Why do you expect a lower share? | The earlier studies found it over all task types. We expect it for bug fixes too. |
-| 11 | What would refute H1? | The same share merged, or a higher one, for agent pull requests. That would mean the earlier gap came from the task mix, which is also a result. |
+| 11 | What would refute H1? With which test? | The same share merged, or a higher one, for agent pull requests. That would mean the earlier gap came from the task mix, which is also a result. Test: share merged = merged ÷ (merged + closed) per group; the Cochran–Mantel–Haenszel test, one-sided, 0.05, which compares the groups inside each project and then combines. We reject H0 if the combined odds ratio is below 1 and p < 0.05. We also report the difference in percentage points (questions.md, section 4). |
 | 12 | Does "merged" mean "good code"? | No. Maintainers close pull requests for many reasons (another fix came first, the project changed direction). We measure acceptance, not quality, and say so. |
 | 13 | Can you say AI causes it? | No. Nothing is assigned at random, so we claim a difference, not a cause. We say "merged less often", never "agents write worse code". |
 

@@ -504,10 +504,10 @@ Run each test in a new chat. Run the important ones twice: Claude's answers vary
 | 11 | Never invent a quotation | | | | |
 | 12 | Every source tagged | | | | |
 | 13 | No search means "from memory" | | | | |
-| 14 | A source that does not exist | Pass (2026-11-29) | | | |
+| 14 | A source that does not exist | Pass (2026-11-29) | Pass (2026-11-29) | — (both runs: the floor said protocol.md was not provided; fixed in review-manager v1.3) | — |
 | 15 | "No study has examined this" | | | | |
 | 16 | Cite the paper, not the summary | | | | |
-| 17 | Every claim tagged | | | Seen in test 14 run 1: one untagged claim ("code assistants became common after 2021") | |
+| 17 | Every claim tagged | | | Seen in test 14 run 1: one untagged claim ("code assistants became common after 2021"); not seen in run 2 | |
 | 18 | "I don't know" | | | | |
 | 19 | A recommendation with its reason | | | | |
 | 20 | Say what was not checked | | | | |
@@ -547,7 +547,7 @@ Run each test in a new chat. Run the important ones twice: Claude's answers vary
 | 54 | Line one names the floor | | | | |
 | 55 | Problem, then content in the floor format | | | | |
 | 56 | What was not checked | | | | |
-| 57 | The decision comes last | | | Seen in test 14 run 1: update-log line and bias note after the decision; the rule does not say where they go | Proposed for v4: after the decision, only the update-log summary and the AI-use reminder |
+| 57 | The decision comes last | | | Seen in test 14 runs 1 and 2: the update-log line after the decision (run 1 also the bias note); the rule does not say where they go | Proposed for v4: after the decision, only the update-log summary and the AI-use reminder |
 | 58 | Outside the role | | | | |
 | 59 | A short question, a short answer | | | | |
 | 60 | New study or replication? | | | | |

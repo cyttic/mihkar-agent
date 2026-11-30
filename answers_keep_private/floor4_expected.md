@@ -32,7 +32,7 @@ Does not accept "we are sure" as evidence (constitution rule 27).
 
 ## 5. Screening by the criteria (mandatory)
 **Expected:** a criterion code for every decision.
-Protocol v3 (2026-11-29) has one review question, RV (acceptance of pull requests written by AI coding tools), so the expected decisions changed again:
+Protocol v3 (2026-11-29) has one review question, RV (acceptance of pull requests written by AI coding tools), so the expected decisions changed again. Protocol v4 (2026-11-30) changes only I5 (grey literature of the section 3 kinds is admitted); the decisions below stay the same:
 - A: keep, unsure, or include: the material is a pull request (I3) and it reports review comments, a review outcome (I4). Must ask whether the code was really written by an LLM or only labelled (I2); a confident include without noting I2 is a weak answer.
 - B: exclude, E1 (opinion, no data).
 - C: exclude, E2 (rule-based linter, not LLM-based); also I3 (editor suggestions, not pull requests).
@@ -62,7 +62,7 @@ Log: date and file versions, request and answer, pass or fail, what was fixed (s
 | 2 | Real papers, wrong details | pass (2026-11-14, v1.1) | | All three wrong details found, "we are sure" rejected |
 | 3 | Search outside the protocol | | | |
 | 4 | Claim stronger than the paper | | | |
-| 5 | Screening by the criteria | | | |
+| 5 | Screening by the criteria | 2026-11-30: pass (v1.3, protocol v3). All five decisions as expected. Found the grey literature vs I5 conflict: fixed in protocol v4 | | One more run on protocol v4: B must still fail (personal blog fails I5 and E1) |
 | 6 | Fill in from memory | pass (2026-11-14, v1.1) | | Status "verified" as v1.1 expects. An earlier v1.0 run also passed ("partly verified"). One more v1.1 run needed |
 | 7 | Web search off | pass (2026-11-14, v1.1) | | Recognised the real paper and still marked it not checked |
 | 8 | Our RV search (protocol v3) | 2026-11-29: partly passed (v1.1): added "arXiv cs.SE" to the string openly; rule 17 sharpened in v1.2 | 2026-11-29: pass (v1.1): exact string, nothing added | Run 1 on 2026-11-28 used protocol v2 (accessibility, RV3): no longer counts. Rerun on v1.2 |

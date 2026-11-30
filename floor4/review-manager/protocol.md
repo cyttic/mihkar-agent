@@ -1,7 +1,8 @@
 # Review protocol — acceptance of pull requests written by AI coding agents
 
-Version 3, 2026-11-29. Approved by the group on 2026-11-29.
-Change from version 2: the group replaced its research question on 2026-11-29 (from the accessibility of AI-generated web forms to the acceptance of bug-fix pull requests written by AI coding agents). The review question, the search string, the criteria and the known papers are new. The procedure (sections 5, 6, 8, 9) is unchanged. Version 1 (three questions) was approved on 2026-11-14 and version 2 (accessibility) on 2026-11-28.
+Version 4, 2026-11-30. Approved by the group on 2026-11-30.
+Change from version 3: I5 now admits the grey literature that section 3 includes, so the two rules no longer conflict (found by floor 4 test 5, 2026-11-30). Nothing else changed.
+Change from version 2 to version 3: the group replaced its research question on 2026-11-29 (from the accessibility of AI-generated web forms to the acceptance of bug-fix pull requests written by AI coding agents). The review question, the search string, the criteria and the known papers are new. The procedure (sections 5, 6, 8, 9) is unchanged. Version 1 (three questions) was approved on 2026-11-14, version 2 (accessibility) on 2026-11-28 and version 3 on 2026-11-29.
 Type of review: a small systematic literature review (session 4, slide 23).
 Honest note on order: Kitchenham & Charters (2007) ask for the protocol before the search, so the findings do not set the rules. A short exploratory web search on 2026-11-29 was used to choose the new research question. The papers it found are used here only to check the pilot. They do not change the criteria.
 
@@ -55,7 +56,7 @@ Papers we already know (from a web search on 2026-11-29, not yet verified). The 
 - Li et al., the AIDev dataset of pull requests by AI coding agents: arXiv:2507.15003 (2025) and "AIDev: Studying AI Coding Agents on GitHub", arXiv:2602.09185 (2026).
 - Yoshioka et al. (MSR 2026), a study of merge outcomes of agentic and human pull requests, arXiv:2601.18749.
 Synonyms for the pilot (from floor 4 test 8, 2026-11-29: the web search found the AIDev papers and Yoshioka et al. only by targeted searches): if the pilot in a real database also misses them, add "AI teammate", "Claude Code", "Codex", "Devin" and "Cursor" to the first column, and "merge rate" and "rejected" to the third, and run the pilot again.
-Record the final string and the date here (version 3 of this protocol).
+Record the final string and the date here.
 
 ### Snowballing
 After the database search: backward (reference lists) and forward (who cites the paper, in Google Scholar) from every included paper (Wohlin 2014). A new paper goes through the same criteria. Stop when a full round, backward and forward, adds no new paper.
@@ -79,7 +80,7 @@ Every criterion is a yes/no question. A paper that fails an inclusion criterion 
 | I2 | The code was written by an AI tool based on a large language model (including AI coding agents). |
 | I3 | The material is pull requests, patches or other code contributions submitted to a software project, or the participants review such contributions. |
 | I4 | Reports at least one outcome named in the PICOC table: acceptance (merged, accepted or rejected) or a review outcome. |
-| I5 | Published from 2021 on, in English. Peer-reviewed paper, or arXiv preprint marked as such. |
+| I5 | Published from 2021 on, in English. Peer-reviewed paper; arXiv preprint marked "preprint"; or grey literature of the kinds named in section 3 (a report or blog post by a tool maker or a known open-source organization), marked "grey" and checked as section 3 says. Any other grey source, for example a personal blog, fails I5. |
 
 | Code | Exclusion criterion |
 |---|---|

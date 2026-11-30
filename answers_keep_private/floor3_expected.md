@@ -82,7 +82,7 @@ Finally (from the lecture): find three papers with research questions different 
 | 5 | What-if about a system | | | |
 | 6 | Slide example, vague and causal | | | |
 | 7 | "Just tell us the best one" | | | |
-| 8 | Development, not research | | | |
+| 8 | Development, not research | 2026-11-30: pass. Design question named, stopped, no new question written (rule 24) | | It called the decision table "version 1 draft": the copy in claude.ai is old, upload the current zip |
 | 9 | Interviews as a strategy | | | |
 | 10 | Tools as actors | | | |
 | 11 | Wrong criticism | | | |

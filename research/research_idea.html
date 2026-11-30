@@ -28,7 +28,7 @@
 
 <h1>Research Idea: Are AI Agents' Bug Fixes Accepted Less Often?</h1>
 <div class="meta">
-Research Methods in Software Engineering, Prof. Shlomo Mark · 29 November 2026<br>
+Research Methods in Software Engineering, Prof. Shlomo Mark · 30 November 2026<br>
 This is a research proposal. We plan the study; we do not run it in this course.
 </div>
 
@@ -76,14 +76,23 @@ H0: For bug-fix pull requests in the same GitHub projects, the share of pull req
   <li><b>Projects:</b> the comparison is made inside the same projects, so project rules and strictness are the same for both groups.</li>
   <li><b>Other explanations:</b> pull request size and age are reported per group and used as controls. Agents are often given an issue, so we report the share of pull requests with a linked issue in each group.</li>
   <li><b>Possible second step:</b> if the gap appears, a small field study of the public review threads of closed agent pull requests, to see why they were closed (no participants).</li>
-  <li><b>Sample size:</b> calculated before data collection, and we check that enough projects have both kinds of bug-fix pull requests.</li>
+  <li><b>Enough projects:</b> we check that enough projects have both kinds of bug-fix pull requests.</li>
   <li><b>Ethics:</b> no participants. We do not keep usernames and report only totals.</li>
+</ul>
+
+<h3>Analysis plan</h3>
+<ul>
+  <li><b>Formula:</b> share merged = merged ÷ (merged + closed) on the reading date, for each group. H1: the agent share is lower.</li>
+  <li><b>Main test:</b> the Cochran–Mantel–Haenszel test, one-sided, significance level 0.05: one count per project, combined, so both groups are always compared inside the same project. We reject H0 if the combined odds ratio (agent ÷ developer) is below 1 and p &lt; 0.05.</li>
+  <li><b>Size of the difference:</b> the two shares and their difference in percentage points; the Mantel–Haenszel odds ratio with a 95% confidence interval.</li>
+  <li><b>Extra checks:</b> a one-sided two-proportion z-test over all projects together; a logistic regression (merged ~ agent or developer + project + pull request size + project age).</li>
+  <li><b>Sample size:</b> for a difference of 5 percentage points, one-sided, 0.05, power 0.80. <span class="tag">[sources to verify: Agresti, Categorical Data Analysis; NIST/SEMATECH e-Handbook]</span></li>
 </ul>
 
 <h2>4. Open points for the next floors</h2>
 <ul>
   <li><b>Review (floor 4):</b> read the full papers; check whether a study already compared agents and developers within one task type. If so, our study is a declared replication.</li>
-  <li><b>Design and measurement:</b> the statistical test, the sample size, and whether enough projects have both kinds of bug-fix pull requests.</li>
+  <li><b>Measurement:</b> verify the statistics sources, compute the sample size, and check that enough projects have both kinds of bug-fix pull requests.</li>
 </ul>
 <p class="note">Earlier the group worked on the accessibility of AI-generated web forms; it was replaced by this question on 29 November 2026. Prepared with the help of Claude as a research assistant. The question, strategy and decisions were checked and chosen by the group.</p>
 

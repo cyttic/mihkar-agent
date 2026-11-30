@@ -61,7 +61,47 @@ If the earlier gap came only from the task mix (for example, agents getting more
 - **Same projects:** only projects that have at least one agent and at least one developer bug-fix pull request in the period are included, so both groups face the same maintainers and rules.
 - **Period:** pull requests opened from 1 February 2025 to 31 July 2025. The AIDev dataset ends on 1 August 2025 (stated in the AIDev paper, arXiv 2602.09185).
 
-## 4. Reasons for our choices
+## 4. How we will analyze the data
+
+### What we count
+
+For each group we count the bug-fix pull requests that were merged and those that were closed without merging on the reading date. Open pull requests are left out and their number is reported.
+
+- a = agent pull requests merged; b = agent pull requests closed, not merged.
+- c = developer pull requests merged; d = developer pull requests closed, not merged.
+
+### The formula
+
+- Share merged for agent pull requests = a ÷ (a + b).
+- Share merged for developer pull requests = c ÷ (c + d).
+- H1 says the first share is lower than the second.
+
+### The main test
+
+- **Cochran–Mantel–Haenszel test, one-sided.** We count a, b, c and d separately for every project, and the test combines all the projects into one answer. So a project with many agent pull requests cannot decide the result by itself, and both groups are always compared inside the same project. [source to verify: Agresti, Categorical Data Analysis]
+- **Significance level:** 0.05, one-sided, because H1 names a direction (lower).
+- **We reject H0** if the combined odds ratio (agent ÷ developer) is below 1 and the one-sided p-value is below 0.05.
+
+### How big the difference is
+
+A p-value alone does not say how big the difference is. We report:
+- the two shares merged and the difference between them, in percentage points;
+- the combined (Mantel–Haenszel) odds ratio, with its 95% confidence interval.
+
+### Extra checks
+
+- **Simple comparison:** the two-proportion z-test, one-sided, over all projects together, without the split by project. If its answer differs from the main test, the projects explain part of the difference, and we say so. [source to verify: NIST/SEMATECH e-Handbook of Statistical Methods]
+- **Other explanations:** a logistic regression, with merged (yes or no) as the result and these inputs: agent or developer, the project, the size of the pull request (lines changed) and the age of the project. If agent pull requests are still merged less often with these inputs, size and age do not explain the difference.
+
+### An invented example (not data)
+
+Agents: 300 merged of 500, so 60%. Developers: 1,400 merged of 2,000, so 70%. The difference is 10 percentage points. In the simple z-test, z = (0.60 − 0.70) ÷ √(0.68 × 0.32 × (1/500 + 1/2000)) ≈ −4.3, so p < 0.001 (0.68 is the share merged of both groups together). The main test would then check that the same gap appears inside the projects.
+
+### Sample size
+
+Calculated before data collection, for the smallest difference we care about: 5 percentage points, one-sided, significance level 0.05, power 0.80. Five points is smaller than the gap in the earlier study (91.0% − 83.8% = 7.2 points), so a real gap of that size would not be missed. We also check that enough projects have both kinds of bug-fix pull requests.
+
+## 5. Reasons for our choices
 
 ### Pull requests on GitHub
 
@@ -99,12 +139,17 @@ If the earlier gap came only from the task mix (for example, agents getting more
 - Reason: projects differ in their rules and how strict they are. Comparing inside the same projects removes this difference.
 - Price: only projects that already accept agent pull requests are studied; they may be friendlier to AI than other projects.
 
+### Comparing inside each project in the test
+
+- Reason: we chose the same projects so that both groups face the same maintainers. The test must keep this: the Cochran–Mantel–Haenszel test compares the groups inside each project and only then combines.
+- Price: projects with very few pull requests add little to the answer.
+
 ### The AIDev dataset
 
 - Reason: public, large, and already marks which pull requests come from which agent.
 - Price: we depend on how it identifies agent pull requests, and it ends on 1 August 2025.
 
-## 5. Our constraints
+## 6. Our constraints
 
 - **Scope:** this is a research proposal. We plan the study but do not run it in this course. The constraints below describe the study as if it were run.
 - **Data:** only public data: pull requests on GitHub and the public AIDev dataset. No company code.
@@ -113,4 +158,5 @@ If the earlier gap came only from the task mix (for example, agents getting more
 - **Ethics:** there are no participants, but the developers and maintainers are people. We do not keep usernames or other details that identify them, and we report only totals.
 - **Known limits:** a developer may have used AI without saying so; then the developer group contains some AI code, which makes a real difference look smaller. Merged is not the same as good. The result holds for bug fixes in open-source projects that accept agent pull requests. Agents are often given an issue to work on, so agent pull requests may link an issue more often than developer pull requests; the bug-fix rule may then keep a larger part of the agent group. We report the share of pull requests with a linked issue in each group.
 - **Floor 2:** the question and hypothesis passed floor 2 on 2026-11-29 (questions v28, after five rounds of fixes).
+- **Analysis plan:** added on 2026-11-30 (questions v29): section 4.
 - **Most important goal:** A, generalization over many projects, agents and developers (group decision, 2026-11-29). Strategy: a sample study (mining pull requests).
